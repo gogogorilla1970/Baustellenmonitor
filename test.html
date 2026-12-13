@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf-8><title>Anzeigeprüfung</title><button onclick="test()">Prüfen</button><pre id=out></pre><iframe src="./" width=360 height=640></iframe><script>
+async function test(){
+let f=document.querySelector('iframe'),w=f.contentWindow,d=f.contentDocument,q=s=>d.querySelector(s),all=s=>[...d.querySelectorAll(s)],click=s=>q(s).click(),wait=ms=>new Promise(r=>setTimeout(r,ms)),log=t=>out.textContent+=t+'\n'
+try{for(let [x,y] of [[320,568],[360,640],[393,780],[1366,768],[740,360]]){
+f.width=x;f.height=y;await wait(150);let errors=[],rows=0
+function check(){if(d.body.scrollWidth>x||d.body.scrollHeight>y||q('main').scrollHeight>q('main').clientHeight+1)errors.push([q('nav [aria-pressed=true]').textContent,d.body.scrollWidth,d.body.scrollHeight,q('main').scrollHeight,q('main').clientHeight])}
+click('#reset');click('#theme');click('#theme');click('#note');click('#closeDlg')
+for(let i of [0,2,3,1]){all('nav button')[i].click();for(let j=0;j<100;j++){check();for(let r of all('.row')){r.click();if(!q('dialog').open)throw Error('Dialog');click('#closeDlg');rows++}if(q('#next').disabled)break;click('#next')}if(!q('#prev').disabled)click('#prev')}
+click('.days button');if(!q('#date').value)throw Error('Datum');click('#reset')
+for(let i=0;i<3;i++){all('section button')[i].click();click('#closeDlg');check()}
+for(let id of ['#line','#rel']){for(let o of q(id).options){q(id).value=o.value;q(id).dispatchEvent(new w.Event('change'));check()}click('#reset')}
+click('#reload');await wait(500);log(x+'×'+y+' Details '+rows+' '+q('#stamp').textContent+' Überlauf '+JSON.stringify(errors.slice(0,4)))}
+f.width=393;f.height=780;log('Fertig')}catch(e){log(e.message)}}
+</script>
