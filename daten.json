@@ -1,7 +1,7 @@
 {
   "stand": "2026-12-14T06:00",
   "bis": "2027-03-14",
-  "lage": "Quellenprüfung 14.12.: [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/), [DB InfraGO](https://bahnbau-nrw.deutschebahn.com/), [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht) und [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) abgerufen. [Zuginfo NRW](https://www.zuginfo.nrw/) ohne auslesbare Details; DB-Übersicht ohne Instandhaltung, go.Rheinland Stand 25.11.2026. Keine Vollständigkeitsgarantie. Keine durchgehende Fahrplanauskunft verifiziert. NEU bedeutet neu im Monitor. S1, S6, S68, RE6, RB48, RE7, RE5, RE1, S8 und RE47 eigenständig überwacht; für RE47 keine neue konkrete Meldung gefunden.",
+  "lage": "Quellenprüfung 14.12.: [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/), [DB InfraGO](https://bahnbau-nrw.deutschebahn.com/), [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht) und [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) abgerufen. [Zuginfo NRW](https://www.zuginfo.nrw/) ohne auslesbare Details; DB-Übersicht ohne Instandhaltung, go.Rheinland Stand 25.11.2026. Keine Vollständigkeitsgarantie. Keine durchgehende Fahrplanauskunft verifiziert. NEU bedeutet neu im Monitor. S1, S6, S68, RE6, RB48, RE7, RE5, RE1, S8 und RE47 eigenständig überwacht; für RE47 keine neue konkrete Meldung gefunden. Undatierter VRR-Nachthinweis bis 31.12. zu RB48, RE1, RE5, RE6 und RE7: mögliche Haltausfälle, Umleitungen und Ersatzbusse. Keine konkreten lokalen Fahrten oder Zeitfenster bestätigt; kein Eintrag für die Schichtrisiko-Zählung. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
   "historie": "S6: Die geplante Bauphase endete am 04.12., 21 Uhr; die separate Signalstörung mit Umleitung Richtung Langenfeld war zuletzt bis 07.12., 22 Uhr prognostiziert. Diese Frist ist abgelaufen, eine bestätigte Aufhebung oder Normalbetriebsmeldung liegt aus der heutigen Recherche nicht vor. Die RB48-Einzelausfälle wegen Fahrzeugreparatur waren laut [NWL](https://www.nwl-info.de/reiseinfos/baustellen-und-ersatzverkehre.html) bis 08.12., 00:46 Uhr prognostiziert und sind nicht mehr aktiv geführt. DB-Aushang [Essen Süd](https://db.info/downloads/schedule/Aenderungstafel_1692.pdf#page=1) nennt abendliche S6-Fahrten 07.–11.12. nur bis Köln-Mülheim; kein direkter Ausfall Düsseldorf–Leverkusen daraus ableitbar. S68-Betriebsaufnahme war für 07.12. vorgesehen, nicht erneut verifiziert. Keine Vollständigkeitsgarantie. Am 14.12. sind die vier akuten Prognosen vom 13.12. abgelaufen; keine bestätigte Entwarnung.",
   "dienst": "Frühdienst 07–15: RE1/RE5/S6 über Leverkusen Mitte oder RB48/S8 über Gruiten prüfen; S68 entfällt ab 14.12., 06 Uhr in angekündigten Zeitfenstern. Zwischendienst 10–18: dieselben Korridore prüfen. Spätdienst 15–23: RB48 und RE1/RE5/RE6/RE7 laut VRR weiterhin von Nachtarbeiten betroffen, konkrete Fahrten offen; letzte Rückfahrt einschließlich Datumswechsel und Anschluss nach Opladen prüfen. Am 18.–20.12. S8-Umleitung beachten. Keine bestätigten Tür-zu-Tür-Verbindungen nach Düsseldorf-Rath einschließlich Fußwegen oder letzten Rückfahrten; keine konkrete Schicht angenommen. [DB](https://www.bahn.de) / [VRR](https://www.vrr.de).",
   "quellen": [
@@ -11,7 +11,7 @@
     "- [go.Rheinland Jahresübersicht](https://wir.gorheinland.com/fileadmin/B2C/Bilder/Fahrplaene/Baustellen/goRheinland_Baustellenjahresuebersicht_bis_Mai2027_Stand_03062026.pdf) · Archivlink, Abruf nicht bestätigt. [Aktuelle Übersicht](https://www.gorheinland.com/auskunft/baustellenuebersicht)"
   ],
   "log": [
-    "14.12.2026: S68-Bauphasen erneut bestätigt. NEU im Monitor: VRR-Nachtarbeiten-Sammelhinweis RB48/RE1/RE5/RE6/RE7 bis 31.12. sowie ergänzende S28-, RE10-, S7- und RE3-Meldungen. S8-Details ergänzt. Vier akute Meldungen vom 13.12. nach Fristablauf aus aktiver Liste entfernt, keine bestätigte Aufhebung. Zehn Linien eigenständig überwacht. Zuginfo-Details und konkrete Schichtverbindungen nicht verifiziert; keine neue konkrete persönliche Reiseauswirkung nachgewiesen.",
+    "14.12.2026: S68-Bauphasen erneut bestätigt. NEU im Monitor: VRR-Nachtarbeiten-Sammelhinweis RB48/RE1/RE5/RE6/RE7 bis 31.12. sowie ergänzende S28-, RE10-, S7- und RE3-Meldungen. S8-Details ergänzt. Vier akute Meldungen vom 13.12. nach Fristablauf aus aktiver Liste entfernt, keine bestätigte Aufhebung. Zehn Linien eigenständig überwacht. Zuginfo-Details und konkrete Schichtverbindungen nicht verifiziert; keine neue konkrete persönliche Reiseauswirkung nachgewiesen. Nachtrag: Kölner Stellwerk mit Angaben je Linie präzisiert; der allgemeine VRR-Nachthinweis zählt nicht als datierte Schichtstörung.",
     "12.12.2026: GEÄNDERT RE7-Haltausfall Opladen/Solingen und RE5 zusätzlich betroffen laut mobil.nrw 03:15; Endprognose 16 Uhr, Text 15 Uhr, vorher 21 Uhr. S1-Nachtphase bis 05 Uhr entfernt. VRR, DB, go.Rheinland und Zuginfo abgerufen; Zuginfo-Details fehlen. Keine verifizierten Tür-zu-Tür-Fahrpläne oder Schichttermine.",
     "11.12.2026: VRR, DB, go.Rheinland und Zuginfo erneut abgerufen. S8-West-Nachtphase bis 05:10 Uhr und S1-Nachtphase 10./11.12. abgelaufen, entfernt; keine bestätigte Aufhebung. Nachtrag: RE6-Umleitung sowie RE7- und S11-Ersatzverkehr laut mobil.nrw bis 12.12., 21 Uhr verlängert. Keine zusätzlichen RE5-Abend- oder RE6-Nachtausfälle angekündigt. Keine neue konkrete persönliche Reiseauswirkung verifiziert; Zuginfo-Details und durchgehende Fahrplanauskunft fehlen.",
     "10.12.2026 (Nachtrag): RE5-Abendphase und RE1-Nachtphase entfernt; Protokolländerung zunächst technisch abgelehnt.",
@@ -165,22 +165,38 @@
       ]
     },
     {
-      "status": "BESTAND",
-      "titel": "Knoten Köln: RE1, RE5, RE7, RB48 und S6",
-      "zeit": "08.01.2027, 21 Uhr–19.01.2027, 21 Uhr; S-Bahn-Ausnahme Nacht 14./15.01.",
-      "info": "Sperrung der Regional- und Ferngleise Köln Hbf und Messe/Deutz; Umleitungen/Ausfälle, Details offen. S-Bahn grundsätzlich regulär außer genannter Nacht. KVB/S-Bahn als Alternative. [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht)",
+      "status": "GEÄNDERT",
+      "titel": "Knoten Köln: Regionalverkehr",
+      "zeit": "08.01.2027, 21 Uhr–19.01.2027, 21 Uhr",
+      "info": "RE1 ohne Düsseldorf-Benrath und Leverkusen Mitte; umgeleiteter RE6 hält zusätzlich dort. RE5 aus Wesel endet in Köln-Mülheim, der Teilausfall beginnt südlich davon. RE7 aus Rheine endet laut VRR in Opladen; RB48 aus Wuppertal in Köln-Mülheim. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
       "linien": [
         "RE1",
         "RE5",
+        "RE6",
         "RE7",
-        "RB48",
-        "S6"
+        "RB48"
       ],
       "relevanz": "Direkt",
       "zeiten": [
         [
           "2027-01-08T21:00",
           "2027-01-19T21:00"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "Knoten Köln: S-Bahn nur in der Nacht 14./15.01.",
+      "zeit": "14.01.2027, 23 Uhr–15.01.2027, 05 Uhr",
+      "info": "S-Bahn-Ausnahme im Knoten Köln nur 14.01., 23 Uhr–15.01., 05 Uhr laut [DB InfraGO](https://www.dbinfrago.com/web/aktuelles/kund-inneninformationen/kund-inneninformationen/2026-KW25-ESTW-Koeln-Bahnsteigdaecher-Koeln-Messe-Deutz-13951902); konkrete S6-Fahrten und Anschlüsse gesondert prüfen.",
+      "linien": [
+        "S6"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2027-01-14T23:00",
+          "2027-01-15T05:00"
         ]
       ]
     },
@@ -247,26 +263,6 @@
         [
           "2027-02-05T21:00",
           "2027-05-14T21:00"
-        ]
-      ]
-    },
-    {
-      "status": "NEU",
-      "titel": "RB48 / RE1 / RE5 / RE6 / RE7 – nächtliche Bauarbeiten",
-      "zeit": "bis 31.12.2026; Einzeltermine offen",
-      "info": "VRR-Sammelhinweis: mögliche Haltausfälle, Umleitungen und Ersatzbusse; keine konkreten lokalen Fahrten bestätigt. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
-      "linien": [
-        "RB48",
-        "RE1",
-        "RE5",
-        "RE6",
-        "RE7"
-      ],
-      "relevanz": "Direkt",
-      "zeiten": [
-        [
-          "2026-07-01T00:00",
-          "2026-12-31T23:59"
         ]
       ]
     },
