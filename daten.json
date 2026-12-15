@@ -11,6 +11,7 @@
     "- [go.Rheinland Jahresübersicht](https://wir.gorheinland.com/fileadmin/B2C/Bilder/Fahrplaene/Baustellen/goRheinland_Baustellenjahresuebersicht_bis_Mai2027_Stand_03062026.pdf) · Archivlink, Abruf nicht bestätigt. [Aktuelle Übersicht](https://www.gorheinland.com/auskunft/baustellenuebersicht)"
   ],
   "log": [
+    "15.12.2026 (Nachtrag): GEÄNDERT Großbaustelle Düsseldorf–Duisburg–Oberhausen/Essen. [VRR-Projektmeldung](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/#:~:text=Gro%C3%9Fbaustelle%20D%C3%BCsseldorf-Duisburg-Oberhausen%2FEssen) nennt 22.–31.01.2027, jeweils 21 Uhr, und zusätzlich S1. Konkrete Ausfälle Richtung Leverkusen/Opladen oder eine geänderte Schichtverbindung sind nicht bestätigt. Kein neuer Gesamtstand.",
     "14.12.2026: S68-Bauphasen erneut bestätigt. NEU im Monitor: VRR-Nachtarbeiten-Sammelhinweis RB48/RE1/RE5/RE6/RE7 bis 31.12. sowie ergänzende S28-, RE10-, S7- und RE3-Meldungen. S8-Details ergänzt. Vier akute Meldungen vom 13.12. nach Fristablauf aus aktiver Liste entfernt, keine bestätigte Aufhebung. Zehn Linien eigenständig überwacht. Zuginfo-Details und konkrete Schichtverbindungen nicht verifiziert; keine neue konkrete persönliche Reiseauswirkung nachgewiesen. Nachtrag: Kölner Stellwerk mit Angaben je Linie präzisiert; der allgemeine VRR-Nachthinweis zählt nicht als datierte Schichtstörung.",
     "12.12.2026: GEÄNDERT RE7-Haltausfall Opladen/Solingen und RE5 zusätzlich betroffen laut mobil.nrw 03:15; Endprognose 16 Uhr, Text 15 Uhr, vorher 21 Uhr. S1-Nachtphase bis 05 Uhr entfernt. VRR, DB, go.Rheinland und Zuginfo abgerufen; Zuginfo-Details fehlen. Keine verifizierten Tür-zu-Tür-Fahrpläne oder Schichttermine.",
     "11.12.2026: VRR, DB, go.Rheinland und Zuginfo erneut abgerufen. S8-West-Nachtphase bis 05:10 Uhr und S1-Nachtphase 10./11.12. abgelaufen, entfernt; keine bestätigte Aufhebung. Nachtrag: RE6-Umleitung sowie RE7- und S11-Ersatzverkehr laut mobil.nrw bis 12.12., 21 Uhr verlängert. Keine zusätzlichen RE5-Abend- oder RE6-Nachtausfälle angekündigt. Keine neue konkrete persönliche Reiseauswirkung verifiziert; Zuginfo-Details und durchgehende Fahrplanauskunft fehlen.",
@@ -201,19 +202,20 @@
       ]
     },
     {
-      "status": "BESTAND",
-      "titel": "RE1 / RE5 / RE6 Düsseldorf–Duisburg–Oberhausen/Essen",
-      "zeit": "24.01.2027, 21 Uhr–31.01.2027, 21 Uhr",
-      "info": "Umleitungen und Teilausfälle wegen Gleis- und Oberleitungsarbeiten; Bus-SEV angekündigt, konkrete Halte und Fahrpläne offen. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "status": "GEÄNDERT",
+      "titel": "S1 / RE1 / RE5 / RE6 Düsseldorf–Duisburg–Oberhausen/Essen",
+      "zeit": "22.01.2027, 21 Uhr–31.01.2027, 21 Uhr",
+      "info": "Umleitungen und Teilausfälle wegen Gleis- und Oberleitungsarbeiten; Ersatzbusse angekündigt. Das ist der Projektzeitraum, kein bestätigter Ausfall Richtung Leverkusen/Opladen. Linienfahrpläne folgen. [VRR-Projektmeldung](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/#:~:text=Gro%C3%9Fbaustelle%20D%C3%BCsseldorf-Duisburg-Oberhausen%2FEssen)",
       "linien": [
+        "S1",
         "RE1",
         "RE5",
         "RE6"
       ],
-      "relevanz": "Umstieg",
+      "relevanz": "Hinweis",
       "zeiten": [
         [
-          "2027-01-24T21:00",
+          "2027-01-22T21:00",
           "2027-01-31T21:00"
         ]
       ]
