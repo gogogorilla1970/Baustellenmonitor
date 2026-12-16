@@ -1,7 +1,7 @@
 {
   "stand": "2026-12-14T06:00",
   "bis": "2027-03-14",
-  "lage": "Quellenprüfung 14.12.: [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/), [DB InfraGO](https://bahnbau-nrw.deutschebahn.com/), [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht) und [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) abgerufen. [Zuginfo NRW](https://www.zuginfo.nrw/) ohne auslesbare Details; DB-Übersicht ohne Instandhaltung, go.Rheinland Stand 25.11.2026. Keine Vollständigkeitsgarantie. Keine durchgehende Fahrplanauskunft verifiziert. NEU bedeutet neu im Monitor. S1, S6, S68, RE6, RB48, RE7, RE5, RE1, S8 und RE47 eigenständig überwacht; für RE47 keine neue konkrete Meldung gefunden. Undatierter VRR-Nachthinweis bis 31.12. zu RB48, RE1, RE5, RE6 und RE7: mögliche Haltausfälle, Umleitungen und Ersatzbusse. Keine konkreten lokalen Fahrten oder Zeitfenster bestätigt; kein Eintrag für die Schichtrisiko-Zählung. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+  "lage": "Quellenprüfung 14.12.: [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/), [DB InfraGO](https://bahnbau-nrw.deutschebahn.com/), [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht) und [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) abgerufen. [Zuginfo NRW](https://www.zuginfo.nrw/) ohne auslesbare Details; DB-Übersicht ohne Instandhaltung, go.Rheinland Stand 25.11.2026. Keine Vollständigkeitsgarantie. Keine durchgehende Fahrplanauskunft verifiziert. NEU bedeutet neu im Monitor. S1, S6, S68, RE6, RB48, RE7, RE5, RE1, S8 und RE47 eigenständig überwacht; für RE47 keine neue konkrete Meldung gefunden. Undatierter VRR-Nachthinweis bis 31.12. zu RB48, RE1, RE5, RE6 und RE7: mögliche Haltausfälle, Umleitungen und Ersatzbusse. Keine konkreten lokalen Fahrten oder Zeitfenster bestätigt; kein Eintrag für die Schichtrisiko-Zählung. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) 16.12.2026 (Nachtrag): S1 Essen Hbf–Essen-Steele neu im Monitor; RE6 Regionalgleissperrung mit genauen Randzeiten ergänzt. Zuginfo nicht auslesbar, DB ohne Instandhaltung, keine verifizierten letzten Rückfahrten. Gesamtstand unverändert. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) / [go.Rheinland PDF](https://www.gorheinland.com/fileadmin/B2C/Bilder/Fahrplaene/Baustellen/Baustellenvorschau_Dezember2026_bis_Februar2027.pdf)",
   "historie": "S6: Die geplante Bauphase endete am 04.12., 21 Uhr; die separate Signalstörung mit Umleitung Richtung Langenfeld war zuletzt bis 07.12., 22 Uhr prognostiziert. Diese Frist ist abgelaufen, eine bestätigte Aufhebung oder Normalbetriebsmeldung liegt aus der heutigen Recherche nicht vor. Die RB48-Einzelausfälle wegen Fahrzeugreparatur waren laut [NWL](https://www.nwl-info.de/reiseinfos/baustellen-und-ersatzverkehre.html) bis 08.12., 00:46 Uhr prognostiziert und sind nicht mehr aktiv geführt. DB-Aushang [Essen Süd](https://db.info/downloads/schedule/Aenderungstafel_1692.pdf#page=1) nennt abendliche S6-Fahrten 07.–11.12. nur bis Köln-Mülheim; kein direkter Ausfall Düsseldorf–Leverkusen daraus ableitbar. S68-Betriebsaufnahme war für 07.12. vorgesehen, nicht erneut verifiziert. Keine Vollständigkeitsgarantie. Am 14.12. sind die vier akuten Prognosen vom 13.12. abgelaufen; keine bestätigte Entwarnung.",
   "dienst": "Frühdienst 07–15: RE1/RE5/S6 über Leverkusen Mitte oder RB48/S8 über Gruiten prüfen; S68 entfällt ab 14.12., 06 Uhr in angekündigten Zeitfenstern. Zwischendienst 10–18: dieselben Korridore prüfen. Spätdienst 15–23: RB48 und RE1/RE5/RE6/RE7 laut VRR weiterhin von Nachtarbeiten betroffen, konkrete Fahrten offen; letzte Rückfahrt einschließlich Datumswechsel und Anschluss nach Opladen prüfen. Am 18.–20.12. S8-Umleitung beachten. Keine bestätigten Tür-zu-Tür-Verbindungen nach Düsseldorf-Rath einschließlich Fußwegen oder letzten Rückfahrten; keine konkrete Schicht angenommen. [DB](https://www.bahn.de) / [VRR](https://www.vrr.de).",
   "quellen": [
@@ -11,6 +11,7 @@
     "- [go.Rheinland Jahresübersicht](https://wir.gorheinland.com/fileadmin/B2C/Bilder/Fahrplaene/Baustellen/goRheinland_Baustellenjahresuebersicht_bis_Mai2027_Stand_03062026.pdf) · Archivlink, Abruf nicht bestätigt. [Aktuelle Übersicht](https://www.gorheinland.com/auskunft/baustellenuebersicht)"
   ],
   "log": [
+    "16.12.2026 (Nachtrag): S1 Essen Hbf–Essen-Steele neu im Monitor; RE6 Regionalgleissperrung mit genauen Randzeiten ergänzt. Zuginfo nicht auslesbar, DB ohne Instandhaltung, keine verifizierten letzten Rückfahrten. Gesamtstand unverändert. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) / [go.Rheinland PDF](https://www.gorheinland.com/fileadmin/B2C/Bilder/Fahrplaene/Baustellen/Baustellenvorschau_Dezember2026_bis_Februar2027.pdf)",
     "15.12.2026 (Nachtrag): GEÄNDERT Großbaustelle Düsseldorf–Duisburg–Oberhausen/Essen. [VRR-Projektmeldung](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/#:~:text=Gro%C3%9Fbaustelle%20D%C3%BCsseldorf-Duisburg-Oberhausen%2FEssen) nennt 22.–31.01.2027, jeweils 21 Uhr, und zusätzlich S1. Konkrete Ausfälle Richtung Leverkusen/Opladen oder eine geänderte Schichtverbindung sind nicht bestätigt. Kein neuer Gesamtstand.",
     "14.12.2026: S68-Bauphasen erneut bestätigt. NEU im Monitor: VRR-Nachtarbeiten-Sammelhinweis RB48/RE1/RE5/RE6/RE7 bis 31.12. sowie ergänzende S28-, RE10-, S7- und RE3-Meldungen. S8-Details ergänzt. Vier akute Meldungen vom 13.12. nach Fristablauf aus aktiver Liste entfernt, keine bestätigte Aufhebung. Zehn Linien eigenständig überwacht. Zuginfo-Details und konkrete Schichtverbindungen nicht verifiziert; keine neue konkrete persönliche Reiseauswirkung nachgewiesen. Nachtrag: Kölner Stellwerk mit Angaben je Linie präzisiert; der allgemeine VRR-Nachthinweis zählt nicht als datierte Schichtstörung.",
     "12.12.2026: GEÄNDERT RE7-Haltausfall Opladen/Solingen und RE5 zusätzlich betroffen laut mobil.nrw 03:15; Endprognose 16 Uhr, Text 15 Uhr, vorher 21 Uhr. S1-Nachtphase bis 05 Uhr entfernt. VRR, DB, go.Rheinland und Zuginfo abgerufen; Zuginfo-Details fehlen. Keine verifizierten Tür-zu-Tür-Fahrpläne oder Schichttermine.",
@@ -221,18 +222,18 @@
       ]
     },
     {
-      "status": "BESTAND",
+      "status": "GEÄNDERT",
       "titel": "RE6 Neuss–Düsseldorf",
-      "zeit": "05.02.–30.04.2027 (über Vorschau hinaus)",
-      "info": "Regionalgleise gesperrt; voraussichtliche Umleitung über Leverkusen Mitte nur Richtung Minden mit Ersatzhalt. RE7/S11 als Alternativen laut Planung. [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht)",
+      "zeit": "05.02.2027, 21 Uhr–30.04.2027, 21 Uhr (Regionalgleise)",
+      "info": "Regionalgleise gesperrt; voraussichtliche Umleitung über Leverkusen Mitte nur Richtung Minden mit Ersatzhalt. RE7/S11 als Alternativen laut Planung. [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht) Genaue Randzeiten: [go.Rheinland PDF](https://www.gorheinland.com/fileadmin/B2C/Bilder/Fahrplaene/Baustellen/Baustellenvorschau_Dezember2026_bis_Februar2027.pdf)",
       "linien": [
         "RE6"
       ],
       "relevanz": "Umstieg",
       "zeiten": [
         [
-          "2027-02-05T00:00",
-          "2027-04-30T23:59"
+          "2027-02-05T21:00",
+          "2027-04-30T21:00"
         ]
       ]
     },
@@ -373,6 +374,38 @@
         [
           "2027-01-10T21:00",
           "2027-05-28T05:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S1 Essen Hbf–Essen-Steele",
+      "zeit": "05.02.2027, 21 Uhr–27.02.2027, 21 Uhr",
+      "info": "Kabelarbeiten, Umleitungen und Teilausfälle, Bus-SEV; Detailfahrpläne folgen. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "S1"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2027-02-05T21:00",
+          "2027-02-27T21:00"
+        ]
+      ]
+    },
+    {
+      "status": "BESTAND",
+      "titel": "S8 Hagen–Wuppertal-Oberbarmen",
+      "zeit": "18.12., 21:10–20.12., 23:30",
+      "info": "Umleitung mit Haltausfällen, zusätzlicher Halt Ennepetal. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "S8"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-18T21:10",
+          "2026-12-20T23:30"
         ]
       ]
     }
