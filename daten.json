@@ -11,6 +11,7 @@
     "- [go.Rheinland Jahresübersicht](https://wir.gorheinland.com/fileadmin/B2C/Bilder/Fahrplaene/Baustellen/goRheinland_Baustellenjahresuebersicht_bis_Mai2027_Stand_03062026.pdf) · Archivlink, Abruf nicht bestätigt. [Aktuelle Übersicht](https://www.gorheinland.com/auskunft/baustellenuebersicht)"
   ],
   "log": [
+    "19.12.2026 (Nachtrag): S6-Ersatzkonzept durch DB InfraGO präzisiert: Essen–Unterrath Bus rund 80 Minuten, Züge aus Köln enden Flughafen Terminal. S8/S68/S28 bestätigt. Zuginfo-Detailabruf leer, keine verifizierten Schichtverbindungen; Gesamtstand unverändert. [DB InfraGO](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Kachselteaser/presseinformationen-9903114).",
     "17.12.2026 (Nachtrag): S68-Zeitfenster und Alternativen S8/S6 durch [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) und [Zuginfo-Suchtreffer](https://www.zuginfo.nrw/?msg=141320) erneut bestätigt; Zuginfo-Detailabruf weiterhin ohne lesbaren Inhalt. S7 Solingen Mitte–Hbf heute 22 Uhr bis morgen 00:51 mit Bus-SEV erneut bestätigt. [DB InfraGO](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Bauprojekte-im-Westen/Bauen-2027-in-Nordrhein-Westfalen-14108200) und [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht) geprüft. Keine neue konkrete Reiseauswirkung belegt; letzte Rückfahrten nicht verifiziert. Vollrecherche nicht ausreichend abgesichert, Gesamtstand unverändert.",
     "16.12.2026 (Nachtrag): S1 Essen Hbf–Essen-Steele neu im Monitor; RE6 Regionalgleissperrung mit genauen Randzeiten ergänzt. Zuginfo nicht auslesbar, DB ohne Instandhaltung, keine verifizierten letzten Rückfahrten. Gesamtstand unverändert. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) / [go.Rheinland PDF](https://www.gorheinland.com/fileadmin/B2C/Bilder/Fahrplaene/Baustellen/Baustellenvorschau_Dezember2026_bis_Februar2027.pdf)",
     "15.12.2026 (Nachtrag): GEÄNDERT Großbaustelle Düsseldorf–Duisburg–Oberhausen/Essen. [VRR-Projektmeldung](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/#:~:text=Gro%C3%9Fbaustelle%20D%C3%BCsseldorf-Duisburg-Oberhausen%2FEssen) nennt 22.–31.01.2027, jeweils 21 Uhr, und zusätzlich S1. Konkrete Ausfälle Richtung Leverkusen/Opladen oder eine geänderte Schichtverbindung sind nicht bestätigt. Kein neuer Gesamtstand.",
@@ -239,10 +240,10 @@
       ]
     },
     {
-      "status": "BESTAND",
+      "status": "GEÄNDERT",
       "titel": "S6 Düsseldorf-Unterrath–Essen Hbf",
       "zeit": "05.02.2027, 21 Uhr–14.05.2027, 21 Uhr",
-      "info": "Teilausfälle, neuer Start-/Zielbahnhof Düsseldorf Flughafen Terminal, Bus-SEV. Südlicher Abschnitt nicht als gesperrt genannt. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "info": "Bus-SEV Essen Hbf–Düsseldorf-Unterrath, rund 80 Minuten; Züge aus Köln enden Flughafen Terminal. Südlicher Abschnitt nicht als gesperrt genannt. [DB InfraGO](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Kachselteaser/presseinformationen-9903114) / [Zuginfo](https://www.zuginfo.nrw/?msg=142319).",
       "linien": [
         "S6"
       ],
