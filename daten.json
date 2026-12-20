@@ -11,6 +11,7 @@
     "- [go.Rheinland Jahresübersicht](https://wir.gorheinland.com/fileadmin/B2C/Bilder/Fahrplaene/Baustellen/goRheinland_Baustellenjahresuebersicht_bis_Mai2027_Stand_03062026.pdf) · Archivlink, Abruf nicht bestätigt. [Aktuelle Übersicht](https://www.gorheinland.com/auskunft/baustellenuebersicht)"
   ],
   "log": [
+    "20.12.2026 (Nachtrag): S68 und S28 erneut bestätigt. S9 als Alternative eingeschränkt: Hagen–Wuppertal heute 06:45–23:20 mit Teilausfällen und Bus-SEV; 21.12. 04:45–05:00 Haltausfälle Hagen–Oberbarmen Richtung Haltern. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) Zuginfo-Detailabruf leer; keine verifizierten Schichtverbindungen oder letzten Rückfahrten. Gesamtstand unverändert.",
     "19.12.2026 (Nachtrag): S6-Ersatzkonzept durch DB InfraGO präzisiert: Essen–Unterrath Bus rund 80 Minuten, Züge aus Köln enden Flughafen Terminal. S8/S68/S28 bestätigt. Zuginfo-Detailabruf leer, keine verifizierten Schichtverbindungen; Gesamtstand unverändert. [DB InfraGO](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Kachselteaser/presseinformationen-9903114).",
     "17.12.2026 (Nachtrag): S68-Zeitfenster und Alternativen S8/S6 durch [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) und [Zuginfo-Suchtreffer](https://www.zuginfo.nrw/?msg=141320) erneut bestätigt; Zuginfo-Detailabruf weiterhin ohne lesbaren Inhalt. S7 Solingen Mitte–Hbf heute 22 Uhr bis morgen 00:51 mit Bus-SEV erneut bestätigt. [DB InfraGO](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Bauprojekte-im-Westen/Bauen-2027-in-Nordrhein-Westfalen-14108200) und [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht) geprüft. Keine neue konkrete Reiseauswirkung belegt; letzte Rückfahrten nicht verifiziert. Vollrecherche nicht ausreichend abgesichert, Gesamtstand unverändert.",
     "16.12.2026 (Nachtrag): S1 Essen Hbf–Essen-Steele neu im Monitor; RE6 Regionalgleissperrung mit genauen Randzeiten ergänzt. Zuginfo nicht auslesbar, DB ohne Instandhaltung, keine verifizierten letzten Rückfahrten. Gesamtstand unverändert. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) / [go.Rheinland PDF](https://www.gorheinland.com/fileadmin/B2C/Bilder/Fahrplaene/Baustellen/Baustellenvorschau_Dezember2026_bis_Februar2027.pdf)",
@@ -408,6 +409,38 @@
         [
           "2026-12-18T21:10",
           "2026-12-20T23:30"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S9 Hagen–Wuppertal Hbf",
+      "zeit": "20.12.2026, 06:45–23:20",
+      "info": "Teilausfälle, Bus-SEV. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "S9"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-20T06:45",
+          "2026-12-20T23:20"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S9 Hagen–Wuppertal-Oberbarmen Richtung Haltern",
+      "zeit": "21.12.2026, 04:45–05:00",
+      "info": "Haltausfälle, Bus-SEV. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "S9"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-21T04:45",
+          "2026-12-21T05:00"
         ]
       ]
     }
