@@ -1,16 +1,20 @@
 {
-  "stand": "2026-12-14T06:00",
-  "bis": "2027-03-14",
-  "lage": "Quellenprüfung 14.12.: [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/), [DB InfraGO](https://bahnbau-nrw.deutschebahn.com/), [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht) und [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) abgerufen. [Zuginfo NRW](https://www.zuginfo.nrw/) ohne auslesbare Details; DB-Übersicht ohne Instandhaltung, go.Rheinland Stand 25.11.2026. Keine Vollständigkeitsgarantie. Keine durchgehende Fahrplanauskunft verifiziert. NEU bedeutet neu im Monitor. S1, S6, S68, RE6, RB48, RE7, RE5, RE1, S8 und RE47 eigenständig überwacht; für RE47 keine neue konkrete Meldung gefunden. Undatierter VRR-Nachthinweis bis 31.12. zu RB48, RE1, RE5, RE6 und RE7: mögliche Haltausfälle, Umleitungen und Ersatzbusse. Keine konkreten lokalen Fahrten oder Zeitfenster bestätigt; kein Eintrag für die Schichtrisiko-Zählung. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) 16.12.2026 (Nachtrag): S1 Essen Hbf–Essen-Steele neu im Monitor; RE6 Regionalgleissperrung mit genauen Randzeiten ergänzt. Zuginfo nicht auslesbar, DB ohne Instandhaltung, keine verifizierten letzten Rückfahrten. Gesamtstand unverändert. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) / [go.Rheinland PDF](https://www.gorheinland.com/fileadmin/B2C/Bilder/Fahrplaene/Baustellen/Baustellenvorschau_Dezember2026_bis_Februar2027.pdf) 17.12.2026 (Nachtrag): S68-Zeitfenster und Alternativen S8/S6 durch [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) und [Zuginfo-Suchtreffer](https://www.zuginfo.nrw/?msg=141320) erneut bestätigt; Zuginfo-Detailabruf weiterhin ohne lesbaren Inhalt. S7 Solingen Mitte–Hbf heute 22 Uhr bis morgen 00:51 mit Bus-SEV erneut bestätigt. [DB InfraGO](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Bauprojekte-im-Westen/Bauen-2027-in-Nordrhein-Westfalen-14108200) und [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht) geprüft. Keine neue konkrete Reiseauswirkung belegt; letzte Rückfahrten nicht verifiziert. Vollrecherche nicht ausreichend abgesichert, Gesamtstand unverändert.\n22.12.: Zuginfo-Detailabruf ohne lesbaren Inhalt; DB, VRR und go.Rheinland geprüft. [DB InfraGO, 21.12.](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Baustart-im-Koelner-Bahnknoten-DB-nimmt-neues-Stellwerk-in-Betrieb--14120080)",
-  "historie": "S6: Die geplante Bauphase endete am 04.12., 21 Uhr; die separate Signalstörung mit Umleitung Richtung Langenfeld war zuletzt bis 07.12., 22 Uhr prognostiziert. Diese Frist ist abgelaufen, eine bestätigte Aufhebung oder Normalbetriebsmeldung liegt aus der heutigen Recherche nicht vor. Die RB48-Einzelausfälle wegen Fahrzeugreparatur waren laut [NWL](https://www.nwl-info.de/reiseinfos/baustellen-und-ersatzverkehre.html) bis 08.12., 00:46 Uhr prognostiziert und sind nicht mehr aktiv geführt. DB-Aushang [Essen Süd](https://db.info/downloads/schedule/Aenderungstafel_1692.pdf#page=1) nennt abendliche S6-Fahrten 07.–11.12. nur bis Köln-Mülheim; kein direkter Ausfall Düsseldorf–Leverkusen daraus ableitbar. S68-Betriebsaufnahme war für 07.12. vorgesehen, nicht erneut verifiziert. Keine Vollständigkeitsgarantie. Am 14.12. sind die vier akuten Prognosen vom 13.12. abgelaufen; keine bestätigte Entwarnung.",
-  "dienst": "Frühdienst 07–15: RE1/RE5/S6 über Leverkusen Mitte oder RB48/S8 über Gruiten prüfen; S68 entfällt ab 14.12., 06 Uhr in angekündigten Zeitfenstern. Zwischendienst 10–18: dieselben Korridore prüfen. Spätdienst 15–23: RB48 und RE1/RE5/RE6/RE7 laut VRR weiterhin von Nachtarbeiten betroffen, konkrete Fahrten offen; letzte Rückfahrt einschließlich Datumswechsel und Anschluss nach Opladen prüfen. 08.–19.01. RE1 ohne Leverkusen Mitte, RE6 mit Ersatzhalt; RE7-Ausfall Opladen–Krefeld, Abendabweichungen offen. S6-Nachtausfälle im Kölner Stadtgebiet 14./15. und 15./16.01. beachten. Keine bestätigten Tür-zu-Tür-Verbindungen nach Düsseldorf-Rath einschließlich Fußwegen oder letzten Rückfahrten; keine konkrete Schicht angenommen. [DB](https://www.bahn.de) / [VRR](https://www.vrr.de).",
+  "stand": "2026-12-27T06:00",
+  "bis": "2027-03-26",
+  "lage": "Quellenprüfung 27.12.2026, 06:00 Uhr Europe/Berlin, kumuliert seit dem zuletzt veröffentlichten Stand 14.12.2026. Geprüft wurden [Zuginfo NRW](https://www.zuginfo.nrw/), [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/), [DB Bahnbau NRW](https://bahnbau-nrw.deutschebahn.com/), [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht) (Stand 23.12.2026), [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) und [Rheinbahn Baustellen](https://www.rheinbahn.de/fahren/verbindungen/baustellen). NEU und GEÄNDERT sind in dieser kumulierten Veröffentlichung gegenüber dem Stand 14.12.2026 zu verstehen, weil die Tagesaktualisierungen dazwischen nicht veröffentlicht werden konnten. Aktuell direkt relevant: RE7/RB48 Leverkusen-Manfort bis 28.12., 12 Uhr, Verspätungen möglich, kein SEV genannt. Nächtliche Bauarbeiten bis 31.12., 23:59 Uhr bei RE1, RE5, RE6, RE7, RB48, S1 und S8 sind ohne konkrete Nachtzeiten gemeldet und deshalb nicht als durchgehende Meldung oder Schichtrisiko gezählt. Für RE47 gab es keine eigenständige neue Meldung; RE47 erscheint nur in widersprüchlichen S7-/S1-Angaben im Archiv. Quellenlücken: Zuginfo-Bauarbeiten Seiten 2–4, viele Detailtexte, PDFs und Ersatzfahrpläne nicht vollständig gelesen; VRR-Details und Verkehrsstörungen nicht vollständig expandiert beziehungsweise ohne Daten; DB Bahnbau/BauInfoPortal ohne verlässliche Detailzeiten; go.Rheinland-PDFs nicht vollständig gelesen; mobil.nrw spiegelt weitgehend Zuginfo; Rheinbahn ohne Standdatum je Maßnahme und nicht alle Akkordeons expandiert, Linien 706–709 widersprüchlich beziehungsweise fehlend; ChatGPT-Forschungsquelle weiterhin nur mit Anmeldung zugänglich und daher nicht verglichen. Kopf-/Textzeiten weichen unter anderem bei S68, RE13 und Münster–Herne-Wanne-Eickel ab; Inhaltsänderungen zu Köln Hbf und Düsseldorf–Duisburg vom 26.12. sind ohne PDF-Prüfung unverifiziert. Keine Live-Auskunft, keine erfundenen Abfahrtszeiten und keine verifizierte letzte Rückfahrt Düsseldorf–Opladen nach 23 Uhr in der Nacht 27./28.12.",
+  "historie": "Archivregel: Abgelaufene Meldungen bleiben im Archiv; Fristablauf ist keine bestätigte Aufhebung. Bestätigt aufgehoben beziehungsweise beendet sind nur RE1/RE9 Eschweiler Hbf am 19.12., RE6/RE7/S11 Dormagen am 22.12. und RB27 Bonn-Oberkassel–Bonn-Beuel am 25.12. Nicht mehr auffindbar ist kein Aufhebungsnachweis, insbesondere bei RB33 Lindern–Heinsberg, RE8/RB27 Pulheim–Stommeln und Rheinbahn 706–709. Ein am 18.12. gemeldeter RE1-Zusatzverkehr Dortmund–Köln wurde am Folgetag nicht bestätigt und daher nicht als Meldung übernommen. Kurze RB25-/RB26-Einschränkungen am 26./27.12. sowie einzelne mobil.nrw-Hinweise ohne belastbaren Zeitraum oder Abschnitt wurden nicht als eigene Meldung eingetragen. Frühere Historie: S6: Die geplante Bauphase endete am 04.12., 21 Uhr; die separate Signalstörung mit Umleitung Richtung Langenfeld war zuletzt bis 07.12., 22 Uhr prognostiziert. Diese Frist ist abgelaufen, eine bestätigte Aufhebung oder Normalbetriebsmeldung liegt aus der heutigen Recherche nicht vor. Die RB48-Einzelausfälle wegen Fahrzeugreparatur waren laut [NWL](https://www.nwl-info.de/reiseinfos/baustellen-und-ersatzverkehre.html) bis 08.12., 00:46 Uhr prognostiziert und sind nicht mehr aktiv geführt. DB-Aushang [Essen Süd](https://db.info/downloads/schedule/Aenderungstafel_1692.pdf#page=1) nennt abendliche S6-Fahrten 07.–11.12. nur bis Köln-Mülheim; kein direkter Ausfall Düsseldorf–Leverkusen daraus ableitbar. S68-Betriebsaufnahme war für 07.12. vorgesehen, nicht erneut verifiziert. Keine Vollständigkeitsgarantie. Am 14.12. sind die vier akuten Prognosen vom 13.12. abgelaufen; keine bestätigte Entwarnung.",
+  "dienst": "Frühdienst 07–15: RE7/RB48 Leverkusen-Manfort bis 28.12., 12 Uhr mit möglichen Verspätungen einplanen; S68-Phasen und RE10-SEV bis 09.01. beachten. Zwischendienst 10–18: dieselben Korridore prüfen; ab 08.01., 21 Uhr Knoten Köln mit RE7-Unterbrechung Leverkusen-Opladen–Krefeld und RB48-Umleitung über Dormagen/Neuss. Spätdienst 15–23: nächtliche Bauarbeiten bis 31.12. ohne konkrete Nachtzeiten, Manfort-Reparatur bis 28.12., 12 Uhr und RE4/RB33-Eingleisigkeit bis 29.12., 10 Uhr können Anschlüsse beeinflussen. Letzte Rückfahrt nach 23 Uhr einschließlich Zubringer ab Düsseldorf-Rath, Datumswechsel und Anschluss nach Opladen vor Fahrtantritt in der offiziellen Auskunft prüfen; keine gesicherte letzte Verbindung und keine SEV-Zeiten in diesem Monitor. Ab 22.01. Großbaustelle Düsseldorf–Duisburg/Oberhausen/Essen, ab 05.02. S6 Derendorf/Unterrath–Essen mit Teilausfällen Unterrath–Essen und Neuss–Düsseldorf/Krefeld mit linienweisen Enden 30.04./14.05.2027. [DB Reiseauskunft](https://www.bahn.de/) · [VRR](https://www.vrr.de/)",
   "quellen": [
-    "- [Zuginfo NRW – S6 Baustellenplakat](https://www.zuginfo.nrw/download/1781871060223_260528_V43Ge_Vorank_ndigung_D_sseldorf_K_ln_21_08_04_12_26_FPLO_30320_BK_336_003_.pdf)",
-    "- [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
-    "- [DB Bahnbau NRW](https://bahnbau-nrw.deutschebahn.com/)",
-    "- [go.Rheinland Jahresübersicht](https://wir.gorheinland.com/fileadmin/B2C/Bilder/Fahrplaene/Baustellen/goRheinland_Baustellenjahresuebersicht_bis_Mai2027_Stand_03062026.pdf) · Archivlink, Abruf nicht bestätigt. [Aktuelle Übersicht](https://www.gorheinland.com/auskunft/baustellenuebersicht)"
+    "- [Zuginfo NRW](https://www.zuginfo.nrw/) – Bauarbeiten und Störungen; Detailseiten/PDFs nicht vollständig gelesen.",
+    "- [VRR Baustellen im SPNV](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) – Projekt- und SEV-Angaben; nicht alle Details expandiert.",
+    "- [DB Bahnbau NRW](https://bahnbau-nrw.deutschebahn.com/) – Projekte und Meldungen; keine verlässlichen Detailzeiten für alle Maßnahmen.",
+    "- [go.Rheinland Baustellenübersicht](https://www.gorheinland.com/auskunft/baustellenuebersicht) – Stand 23.12.2026; PDFs nicht vollständig gelesen.",
+    "- [mobil.nrw SPNV-Meldungen](https://www.mobil.nrw/spnv-meldungen.html) – Detailmeldungen, weitgehend Zuginfo-Spiegel.",
+    "- [Rheinbahn Baustellen](https://www.rheinbahn.de/fahren/verbindungen/baustellen) – Maßnahmen ohne Standdatum je Eintrag; nicht alle Details expandiert.",
+    "- [DB InfraGO zum Kölner Bahnknoten, 21.12.2026](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Baustart-im-Koelner-Bahnknoten-DB-nimmt-neues-Stellwerk-in-Betrieb--14120080)"
   ],
   "log": [
+    "27.12.2026: Kumulierte Aktualisierung seit dem veröffentlichten Stand 14.12.2026; Vorschau bis 26.03.2027. NEU direkt RE7/RB48 Leverkusen-Manfort 25.12., 19 Uhr–28.12., 12 Uhr, Verspätungen möglich, kein SEV genannt. GEÄNDERT RE4/RB33 Hückelhoven-Baal–Rheydt Hbf bis 29.12., 10 Uhr verlängert. Eingearbeitet wurden außerdem die Tagesprüfungen 15.–26.12.: Personalausfälle und Störungen unter anderem bei RE5, RE6, RE7, RB48, S1, S6, S8 und S28; S28 Düsseldorf–Wuppertal bis 21.12., 03 Uhr; RE10 Düsseldorf–Krefeld mit SEV bis 09.01., 03 Uhr; Großbaustelle Oberhausen–Wanne-Eickel bis 22.01.; Knoten Köln 08.–19.01.; Düsseldorf–Duisburg 22.–31.01.; S6 Derendorf/Unterrath–Essen und Neuss–Düsseldorf/Krefeld ab 05.02. mit linienweisen Enden; Rheinbahn Wehrhahn, U76/U79 und Nordstraße. Bestätigt aufgehoben nur RE1/RE9 Eschweiler, RE6/RE7/S11 Dormagen und RB27 Bonn-Oberkassel–Bonn-Beuel; alle übrigen abgelaufenen Meldungen sind archiviert, nicht als aufgehoben gewertet. Quellenlücken und unverifizierte letzte Rückfahrt nach 23 Uhr stehen in der Lagebeschreibung. [Zuginfo NRW](https://www.zuginfo.nrw/) · [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
     "22.12.2026 (Nachtrag): Knoten Köln präzisiert, zusätzliche S6-Nacht 15./16.01., RE7-Ausfallabschnitt laut DB Opladen–Krefeld. [DB InfraGO, 21.12.](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Baustart-im-Koelner-Bahnknoten-DB-nimmt-neues-Stellwerk-in-Betrieb--14120080) Zuginfo-Detailabruf leer; keine verifizierten Schichtverbindungen. Gesamtstand unverändert.",
     "20.12.2026 (Nachtrag): S68 und S28 erneut bestätigt. S9 als Alternative eingeschränkt: Hagen–Wuppertal heute 06:45–23:20 mit Teilausfällen und Bus-SEV; 21.12. 04:45–05:00 Haltausfälle Hagen–Oberbarmen Richtung Haltern. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) Zuginfo-Detailabruf leer; keine verifizierten Schichtverbindungen oder letzten Rückfahrten. Gesamtstand unverändert.",
     "19.12.2026 (Nachtrag): S6-Ersatzkonzept durch DB InfraGO präzisiert: Essen–Unterrath Bus rund 80 Minuten, Züge aus Köln enden Flughafen Terminal. S8/S68/S28 bestätigt. Zuginfo-Detailabruf leer, keine verifizierten Schichtverbindungen; Gesamtstand unverändert. [DB InfraGO](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Kachselteaser/presseinformationen-9903114).",
@@ -34,91 +38,106 @@
   ],
   "meldungen": [
     {
-      "status": "BESTAND",
-      "titel": "S1 Duisburg-Rahm–Düsseldorf Flughafen",
-      "zeit": "07.12., 12:04–13.12., 10 Uhr (Prognose)",
-      "info": "Brückenschaden, Langsamfahrt, mögliche Teilausfälle; Dauer unklar. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "status": "NEU",
+      "titel": "RE7 / RB48 Leverkusen-Manfort",
+      "zeit": "25.12., 19 Uhr–28.12.2026, 12 Uhr",
+      "info": "Bahnübergang-Reparatur in Leverkusen-Manfort; Verspätungen möglich, kein SEV genannt. [Zuginfo NRW](https://www.zuginfo.nrw/)",
       "linien": [
-        "S1"
+        "RE7",
+        "RB48"
       ],
-      "relevanz": "Umstieg",
+      "relevanz": "Direkt",
       "zeiten": [
         [
-          "2026-12-07T12:04",
-          "2026-12-13T10:00"
+          "2026-12-25T19:00",
+          "2026-12-28T12:00"
         ]
       ]
     },
     {
-      "status": "BESTAND",
-      "titel": "S6 Langenfeld-Berghausen–Leverkusen-Rheindorf",
-      "zeit": "13.12., 04:17–06:17",
-      "info": "Zugreparatur beendet, Restverspätungen und mögliche Teilausfälle. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "status": "GEÄNDERT",
+      "titel": "Knoten Köln: Regionalverkehr",
+      "zeit": "08.01.2027, 21 Uhr–19.01.2027, 21 Uhr",
+      "info": "RE7 zwischen Leverkusen-Opladen und Krefeld unterbrochen, abends Abweichungen möglich; RB48 südlich von Köln Süd über Dormagen und Neuss nach Krefeld umgeleitet, Abschnitt Köln-Mülheim–Köln Süd unterbrochen; S11 Dormagen–Köln-Mülheim betroffen; RE1 ohne Leverkusen Mitte/Benrath, Ersatzhalte Dormagen/Neuss; RE6 mit Ersatzhalten Leverkusen Mitte/Benrath/Köln-Mülheim; RE5 Köln-Mülheim–Hürth-Kalscheuren unterbrochen. VRR-Aktualisierung 25.12. ohne sichtbare Inhaltsänderung; Zuginfo-Änderungszeit 26.12., 18:56 Uhr, mögliche PDF-/Plakatänderung nicht verifiziert, Zeitraum unverändert. [DB InfraGO, 21.12.](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Baustart-im-Koelner-Bahnknoten-DB-nimmt-neues-Stellwerk-in-Betrieb--14120080) · [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "RE1",
+        "RE5",
+        "RE6",
+        "RE7",
+        "RB48",
+        "S11"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2027-01-08T21:00",
+          "2027-01-19T21:00"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "Düsseldorf–Duisburg–Oberhausen/Essen",
+      "zeit": "22.01.2027, 21 Uhr–31.01.2027, 21 Uhr",
+      "info": "Großbaustelle mit Umleitungen und Teilausfällen wegen Gleis- und Oberleitungsarbeiten; Ersatzbusse angekündigt. Betroffen laut Quellen: RE1, RE2, RE3, RE5, RE6, RE11, RE19, RE42, RE44, RB33 und S1. Das ist der Projektzeitraum, kein bestätigter Ausfall Richtung Leverkusen/Opladen; Linienfahrpläne und konkrete Schichtverbindungen offen. Zuginfo-Änderungszeit 26.12., 13:17 Uhr, Zeitraum und sichtbare Linien unverändert, Detailinhalt nicht verifiziert. [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "RE1",
+        "RE2",
+        "RE3",
+        "RE5",
+        "RE6",
+        "RE11",
+        "RE19",
+        "RE42",
+        "RE44",
+        "RB33",
+        "S1"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2027-01-22T21:00",
+          "2027-01-31T21:00"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "RE7 Neuss–Düsseldorf / Neuss–Krefeld",
+      "zeit": "05.02.2027, 21 Uhr–14.05.2027, 21 Uhr",
+      "info": "Teilausfälle Krefeld–Neuss mit Bus-SEV im Gesamtprojekt Neuss–Düsseldorf/Krefeld; konkrete RE7-Halte und Fahrpläne offen. Linienweise Projektenden 30.04. beziehungsweise 14.05.2027, RE7 bis 14.05.2027; go.Rheinland nennt Neuss–Düsseldorf insgesamt nur bis 30.04.2027. [VRR Jahresausblick](https://www.vrr.de/aktuelles/meldungen/umfangreiche-bauarbeiten-im-schienennetz-das-erwartet-fahrgaeste-in-2027/) · [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "RE7"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2027-02-05T21:00",
+          "2027-05-14T21:00"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "S6 Düsseldorf-Derendorf/Unterrath–Essen Hbf",
+      "zeit": "05.02.2027, 21 Uhr–14.05.2027, 21 Uhr",
+      "info": "Teilausfälle Düsseldorf-Unterrath–Essen, SEV-Busse; Züge aus Köln enden Düsseldorf Flughafen Terminal, spätere Quelle nennt neuen Start Düsseldorf Flughafen. Köln–Derendorf nur 60-Minuten-Takt. SEV-Abschnitt widersprüchlich: Rath–Flughafen Terminal, Essen–Unterrath beziehungsweise Derendorf/Unterrath–Essen; Ersatzfahrplan verlinkt, Zeiten hier nicht übernommen. Rath liegt im betroffenen Abschnitt. [DB InfraGO](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Kachselteaser/presseinformationen-9903114) · [Zuginfo NRW](https://www.zuginfo.nrw/?msg=142319) · [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
       "linien": [
         "S6"
       ],
       "relevanz": "Direkt",
       "zeiten": [
         [
-          "2026-12-13T04:17",
-          "2026-12-13T06:17"
+          "2027-02-05T21:00",
+          "2027-05-14T21:00"
         ]
       ]
     },
     {
-      "status": "BESTAND",
-      "titel": "RE1 / RE7",
-      "zeit": "13.12., 04:49–14:51 (Text 11:24)",
-      "info": "Personalausfall: RE1 Köln 04:49 Richtung Hamm; RE7 Rheine 07:08 und Münster 08:35 Richtung Krefeld sowie Krefeld 11:35 Richtung Rheine entfallen; Folgetakte prüfen. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
-      "linien": [
-        "RE1",
-        "RE7"
-      ],
-      "relevanz": "Direkt",
-      "zeiten": [
-        [
-          "2026-12-13T04:49",
-          "2026-12-13T14:51"
-        ]
-      ]
-    },
-    {
-      "status": "BESTAND",
-      "titel": "RE5 Oberhausen–Sterkrade",
-      "zeit": "13.12., 04:08–07 Uhr",
-      "info": "Streckenreparatur beendet, Restverspätungen möglich. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
-      "linien": [
-        "RE5"
-      ],
-      "relevanz": "Umstieg",
-      "zeiten": [
-        [
-          "2026-12-13T04:08",
-          "2026-12-13T07:00"
-        ]
-      ]
-    },
-    {
-      "status": "BESTAND",
-      "titel": "S1 Regelfahrplan",
-      "zeit": "ab 13.12.2026",
-      "info": "Zwei zusätzliche Nachtfahrten Dortmund–Solingen für Stundentakt; Essen–Dortmund werktags und samstags bis ca. 20 Uhr Viertelstundentakt. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
-      "linien": [
-        "S1"
-      ],
-      "relevanz": "Hinweis",
-      "zeiten": [
-        [
-          "2026-12-13T00:00",
-          null
-        ]
-      ]
-    },
-    {
-      "status": "BESTAND",
+      "status": "GEÄNDERT",
       "titel": "S68 Wuppertal-Vohwinkel–Langenfeld",
       "zeit": "14.12., 06 Uhr–23.12., 19 Uhr; 28.12., 06–19 Uhr; 04.01.2027, 06 Uhr–07.01., 19 Uhr",
-      "info": "S8 und S6 als Ersatz. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "info": "Teilausfälle in den genannten Phasen; S8 und S6 als Ersatz. Quellenkopf nennt als Gesamtende 08.01.2027, 06:05 Uhr, während die letzte veröffentlichte Phase am 07.01. um 19 Uhr endet; diese Abweichung ist nicht aufgelöst. [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
       "linien": [
         "S68"
       ],
@@ -140,53 +159,409 @@
     },
     {
       "status": "GEÄNDERT",
-      "titel": "S8 Wuppertal-Vohwinkel–Neuss",
-      "zeit": "18.12., 20:40–20.12., 23:50",
-      "info": "Umleitung, Haltausfälle, Ersatzbusse, teilweise frühere Abfahrten; Anschluss Gruiten separat prüfen. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) Zusätzlich Halt Düsseldorf-Bilk; Hagen–Oberbarmen ebenfalls 18.12., 21:10–20.12., 23:30 betroffen, Zusatzhalt Ennepetal. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "titel": "RE4 / RB33 Hückelhoven-Baal–Rheydt Hbf",
+      "zeit": "25.12., 20 Uhr–29.12.2026, 10 Uhr",
+      "info": "Eingleisige Betriebsführung; Verspätungen und Teilausfälle möglich. Ende von 28.12., 10 Uhr auf 29.12., 10 Uhr verlängert, Ende laut Quelle noch nicht abschätzbar; Ersatzfahrplan RE4 verlinkt, kein SEV im sichtbaren Text. [Zuginfo NRW](https://www.zuginfo.nrw/)",
       "linien": [
-        "S8"
+        "RE4",
+        "RB33"
       ],
       "relevanz": "Umstieg",
       "zeiten": [
         [
-          "2026-12-18T20:40",
-          "2026-12-20T23:50"
+          "2026-12-25T20:00",
+          "2026-12-29T10:00"
         ]
       ]
     },
     {
-      "status": "BESTAND",
-      "titel": "S28 Düsseldorf–Wuppertal",
-      "zeit": "19.–20.12. ganztägig",
-      "info": "Teilausfälle, SEV; zusätzliche Ausweichoption eingeschränkt. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "status": "NEU",
+      "titel": "Rheinbahn 707 Jacobistraße",
+      "zeit": "26.05.2026, 07 Uhr–31.12.2026, 04 Uhr",
+      "info": "Steig 2 verlegt, Umleitung über Venloer Straße. Am 26./27.12. nicht mehr in der Rheinbahn-Baustellenliste gefunden; das ist keine bestätigte Aufhebung. [Rheinbahn Jacobistraße](https://www.rheinbahn.de/Jacobistrasse) · [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
       "linien": [
-        "S28"
+        "707"
       ],
       "relevanz": "Umstieg",
       "zeiten": [
         [
-          "2026-12-19T00:00",
-          "2026-12-20T23:59"
+          "2026-05-26T07:00",
+          "2026-12-31T04:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE13 Düsseldorf-Bilk–Venlo",
+      "zeit": "02.01.2027, 06:55–21 Uhr; Text zusätzlich 03.01., 06:55–21 Uhr",
+      "info": "Haltausfall Düsseldorf-Bilk, Zusatzhalt Völkinger Straße; S8/S11/S28 als Alternativen. Quellenkopf nennt nur 02.01., Text 02.–03.01. jeweils 06:55–21 Uhr, daher beide Fenster geführt. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE13"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2027-01-02T06:55",
+          "2027-01-02T21:00"
+        ],
+        [
+          "2027-01-03T06:55",
+          "2027-01-03T21:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE19 Bocholt/Arnhem–Düsseldorf",
+      "zeit": "07.01.2027, 00:40 Uhr–09.01.2027, 00:51 Uhr",
+      "info": "Einschränkungen Bocholt/Arnhem–Düsseldorf; konkrete Ausfälle und Ersatzverkehr offen. [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "RE19"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2027-01-07T00:40",
+          "2027-01-09T00:51"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE10 Düsseldorf–Krefeld",
+      "zeit": "25.12.2026, 00 Uhr–09.01.2027, 03 Uhr",
+      "info": "Teilausfälle mit Bus-SEV; Ersatzfahrplan verlinkt, SEV-Zeiten hier nicht übernommen. VRR-Aktualisierung 25.12. ohne sichtbare Inhaltsänderung. [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) · [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE10"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-25T00:00",
+          "2027-01-09T03:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RB36 Oberhausen–Duisburg-Ruhrort",
+      "zeit": "Nächte 09./10.01., 21:15–01 Uhr und 11./12.01.2027, 21:15–05 Uhr",
+      "info": "Teilausfälle mit SEV in den genannten Nächten; SEV-Zeiten hier nicht übernommen. [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "RB36"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2027-01-09T21:15",
+          "2027-01-10T01:00"
+        ],
+        [
+          "2027-01-11T21:15",
+          "2027-01-12T05:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE19 Nacht Duisburg/Oberhausen/Wesel/Emmerich",
+      "zeit": "09.01.2027, 22 Uhr–10.01.2027, 06 Uhr",
+      "info": "Teilausfälle Duisburg-Großenbaum–Oberhausen 22–05 Uhr und Wesel–Emmerich 00–06 Uhr; Ersatzfahrplan und SEV-Lagepläne verlinkt, Zeiten hier nicht übernommen. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE19"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2027-01-09T22:00",
+          "2027-01-10T06:00"
         ]
       ]
     },
     {
       "status": "GEÄNDERT",
-      "titel": "Knoten Köln: Regionalverkehr",
-      "zeit": "08.01.2027, 21 Uhr–19.01.2027, 21 Uhr",
-      "info": "RE1 ohne Leverkusen Mitte/Benrath, Ersatzhalte Dormagen/Neuss; RE6 mit Ersatzhalten Leverkusen Mitte/Benrath/Köln-Mülheim; RE5 unterbrochen Köln-Mülheim–Hürth-Kalscheuren; RE7 laut DB Opladen–Krefeld unterbrochen, abends Abweichungen; RB48 Köln-Mülheim–Köln Süd unterbrochen, südliche Züge nach Krefeld umgeleitet. [DB InfraGO, 21.12.](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Baustart-im-Koelner-Bahnknoten-DB-nimmt-neues-Stellwerk-in-Betrieb--14120080)",
+      "titel": "Rheinbahn Wehrhahn",
+      "zeit": "Nächte 10.–15.01. und 17.–22.01.2027, jeweils 22–04:15 Uhr",
+      "info": "U71, U72, U73, U83 und 737 betroffen; SEV Bilk S–Wehrhahn S. [Rheinbahn Baustellen](https://www.rheinbahn.de/fahren/verbindungen/baustellen)",
       "linien": [
-        "RE1",
-        "RE5",
-        "RE6",
-        "RE7",
-        "RB48"
+        "U71",
+        "U72",
+        "U73",
+        "U83",
+        "737"
       ],
-      "relevanz": "Direkt",
+      "relevanz": "Umstieg",
       "zeiten": [
         [
-          "2027-01-08T21:00",
-          "2027-01-19T21:00"
+          "2027-01-10T22:00",
+          "2027-01-11T04:15"
+        ],
+        [
+          "2027-01-11T22:00",
+          "2027-01-12T04:15"
+        ],
+        [
+          "2027-01-12T22:00",
+          "2027-01-13T04:15"
+        ],
+        [
+          "2027-01-13T22:00",
+          "2027-01-14T04:15"
+        ],
+        [
+          "2027-01-14T22:00",
+          "2027-01-15T04:15"
+        ],
+        [
+          "2027-01-17T22:00",
+          "2027-01-18T04:15"
+        ],
+        [
+          "2027-01-18T22:00",
+          "2027-01-19T04:15"
+        ],
+        [
+          "2027-01-19T22:00",
+          "2027-01-20T04:15"
+        ],
+        [
+          "2027-01-20T22:00",
+          "2027-01-21T04:15"
+        ],
+        [
+          "2027-01-21T22:00",
+          "2027-01-22T04:15"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "Oberhausen Hbf–Herne-Wanne-Eickel",
+      "zeit": "25.12.2026, 21 Uhr–22.01.2027, 21 Uhr",
+      "info": "Großbaustelle mit Teilausfällen bei RE2, RE3, RE42, RB32, RB46 und S2; RB35 erst ab 28.12., 21 Uhr. SEV-Busse eingerichtet, SEV-Haltestelle Wanne-Eickel Richtung Gelsenkirchen voraussichtlich bis 14.05.2027 in der Heidstraße; Zusatzbusse zum Biathlon am 30.12., 21:00–22:30 Uhr. RE5/RE19 als Alternative Düsseldorf–Oberhausen prüfen. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE2",
+        "RE3",
+        "RE42",
+        "RB32",
+        "RB35",
+        "RB46",
+        "S2"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-25T21:00",
+          "2027-01-22T21:00"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "Rheinbahn U76 / U79",
+      "zeit": "Nächte 25./26.01. und 26./27.01.2027, jeweils 22–04 Uhr",
+      "info": "U76 und U79 enden Düsseldorf-Oberbilk S; SEV ab Oberbilk S. U79-Detailtext war abgeschnitten. [Rheinbahn Baustellen](https://www.rheinbahn.de/fahren/verbindungen/baustellen)",
+      "linien": [
+        "U76",
+        "U79"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2027-01-25T22:00",
+          "2027-01-26T04:00"
+        ],
+        [
+          "2027-01-26T22:00",
+          "2027-01-27T04:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE4 / RE13 / RB39 Neuss–Düsseldorf",
+      "zeit": "05.02.2027, 21 Uhr–30.04.2027, 21 Uhr",
+      "info": "Teilausfälle und Umleitungen im Gesamtprojekt Neuss–Düsseldorf/Krefeld; diese Linien enden laut Quellen am 30.04.2027. go.Rheinland nennt für Neuss–Düsseldorf insgesamt ebenfalls 30.04.2027. [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) · [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE4",
+        "RE13",
+        "RB39"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2027-02-05T21:00",
+          "2027-04-30T21:00"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "RE6 Neuss–Düsseldorf",
+      "zeit": "05.02.2027, 21 Uhr–30.04.2027, 21 Uhr (Regionalgleise)",
+      "info": "Regionalgleise Neuss–Düsseldorf gesperrt; voraussichtliche Umleitung über Leverkusen Mitte nur Richtung Minden mit Ersatzhalt. RE7/S11 wurden in der Planung als Alternativen genannt. Linienweise Enden im Gesamtprojekt: RE6 bis 30.04.2027, andere Linien teils bis 14.05.2027; go.Rheinland nennt für Neuss–Düsseldorf insgesamt 30.04.2027. [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht) · [Zuginfo NRW](https://www.zuginfo.nrw/?msg=142356)",
+      "linien": [
+        "RE6"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2027-02-05T21:00",
+          "2027-04-30T21:00"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "Münster–Herne-Wanne-Eickel",
+      "zeit": "05.02.2027, 21 Uhr–14.05.2027, 21 Uhr; Quellenkopf 05.02., 20 Uhr",
+      "info": "Teilausfälle bei RE2, RE41, RE42, RB63, S2 und S9 mit SEV. Beginn im Quellenkopf 20 Uhr, im Text 21 Uhr; diese Abweichung ist nicht aufgelöst. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE2",
+        "RE41",
+        "RE42",
+        "RB63",
+        "S2",
+        "S9"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2027-02-05T21:00",
+          "2027-05-14T21:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE10 / RE44 / RB31 Neuss–Düsseldorf/Krefeld",
+      "zeit": "05.02.2027, 21 Uhr–14.05.2027, 21 Uhr",
+      "info": "Teilausfälle und Umleitungen im Gesamtprojekt Neuss–Düsseldorf/Krefeld; diese Linien enden laut Quellen am 14.05.2027. [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/) · [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE10",
+        "RE44",
+        "RB31"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2027-02-05T21:00",
+          "2027-05-14T21:00"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "RE19 geänderte Abfahrt / Emmerich",
+      "zeit": "22.12.2026, 08 Uhr–13.07.2027, 23 Uhr; Text ab 13.12.2026",
+      "info": "Geänderte Abfahrt und Umstieg Emmerich; Abschnitt, konkrete Fahrten und SEV in der Übersicht nicht ausgewiesen. Kopf- und Textbeginn weichen ab. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "linien": [
+        "RE19"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-22T08:00",
+          "2027-07-13T23:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "Rheinbahn U78 / U79 Nordstraße",
+      "zeit": "bis auf Weiteres, Stand 27.12.2026",
+      "info": "Halt Nordstraße wird nicht bedient; Alternativen Heinrich-Heine-Allee oder ERGO-Platz/Klever Straße. 701 und 705 nicht betroffen. Beginn in der Quelle nicht genannt. [Rheinbahn Baustellen](https://www.rheinbahn.de/fahren/verbindungen/baustellen)",
+      "linien": [
+        "U78",
+        "U79"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-23T00:00",
+          null
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE16 / RB40 Essen Hbf",
+      "zeit": "25.12., 12:21 Uhr–28.12.2026, 20 Uhr",
+      "info": "Weichenstörung Essen Hbf; kein SEV genannt. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE16",
+        "RB40"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-25T12:21",
+          "2026-12-28T20:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RB31 Duisburg–Moers–Xanten Platzangebot",
+      "zeit": "01.12., 02 Uhr–28.12.2026, 23:59 Uhr",
+      "info": "Vermindertes Platzangebot Duisburg–Moers–Xanten. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "linien": [
+        "RB31"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-01T02:00",
+          "2026-12-28T23:59"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RB33 Lindern–Heinsberg",
+      "zeit": "25.12., 20:50 Uhr–29.12.2026, 04:50 Uhr",
+      "info": "Fahrzeugausfall und Teilausfälle; kein SEV genannt. Am 27.12. in den gelesenen Listen nicht auffindbar, keine bestätigte Aufhebung. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RB33"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-25T20:50",
+          "2026-12-29T04:50"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE8 / RB27 Pulheim–Stommeln",
+      "zeit": "24.12., 09:58 Uhr–30.12.2026, 12 Uhr",
+      "info": "Bahnübergang betroffen; Züge fahren im Abschnitt, Detailtext abgeschnitten. Am 27.12. in den gelesenen Listen nicht auffindbar, keine bestätigte Aufhebung. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE8",
+        "RB27"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-24T09:58",
+          "2026-12-30T12:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RB39 Düsseldorf–Neuss",
+      "zeit": "02.01.2027, 00:50 Uhr–03.01.2027, 00:21 Uhr",
+      "info": "Nachteinschränkung Düsseldorf–Neuss; Ersatzverkehr in der Übersicht offen. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RB39"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2027-01-02T00:50",
+          "2027-01-03T00:21"
         ]
       ]
     },
@@ -208,160 +583,104 @@
     },
     {
       "status": "GEÄNDERT",
-      "titel": "S1 / RE1 / RE5 / RE6 Düsseldorf–Duisburg–Oberhausen/Essen",
-      "zeit": "22.01.2027, 21 Uhr–31.01.2027, 21 Uhr",
-      "info": "Umleitungen und Teilausfälle wegen Gleis- und Oberleitungsarbeiten; Ersatzbusse angekündigt. Das ist der Projektzeitraum, kein bestätigter Ausfall Richtung Leverkusen/Opladen. Linienfahrpläne folgen. [VRR-Projektmeldung](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/#:~:text=Gro%C3%9Fbaustelle%20D%C3%BCsseldorf-Duisburg-Oberhausen%2FEssen)",
-      "linien": [
-        "S1",
-        "RE1",
-        "RE5",
-        "RE6"
-      ],
-      "relevanz": "Hinweis",
-      "zeiten": [
-        [
-          "2027-01-22T21:00",
-          "2027-01-31T21:00"
-        ]
-      ]
-    },
-    {
-      "status": "GEÄNDERT",
-      "titel": "RE6 Neuss–Düsseldorf",
-      "zeit": "05.02.2027, 21 Uhr–30.04.2027, 21 Uhr (Regionalgleise)",
-      "info": "Regionalgleise gesperrt; voraussichtliche Umleitung über Leverkusen Mitte nur Richtung Minden mit Ersatzhalt. RE7/S11 als Alternativen laut Planung. [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht) Genaue Randzeiten: [go.Rheinland PDF](https://www.gorheinland.com/fileadmin/B2C/Bilder/Fahrplaene/Baustellen/Baustellenvorschau_Dezember2026_bis_Februar2027.pdf)",
-      "linien": [
-        "RE6"
-      ],
-      "relevanz": "Umstieg",
-      "zeiten": [
-        [
-          "2027-02-05T21:00",
-          "2027-04-30T21:00"
-        ]
-      ]
-    },
-    {
-      "status": "GEÄNDERT",
-      "titel": "S6 Düsseldorf-Unterrath–Essen Hbf",
-      "zeit": "05.02.2027, 21 Uhr–14.05.2027, 21 Uhr",
-      "info": "Bus-SEV Essen Hbf–Düsseldorf-Unterrath, rund 80 Minuten; Züge aus Köln enden Flughafen Terminal. Südlicher Abschnitt nicht als gesperrt genannt. [DB InfraGO](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Kachselteaser/presseinformationen-9903114) / [Zuginfo](https://www.zuginfo.nrw/?msg=142319).",
+      "titel": "S6 Köln-Mülheim–Köln-Worringen",
+      "zeit": "15.01.2027, 22 Uhr–16.01., 05 Uhr",
+      "info": "Zugausfall, Bus-SEV. [DB InfraGO, 21.12.](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Baustart-im-Koelner-Bahnknoten-DB-nimmt-neues-Stellwerk-in-Betrieb--14120080)",
       "linien": [
         "S6"
       ],
-      "relevanz": "Direkt",
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2027-01-15T22:00",
+          "2027-01-16T05:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "Aachen–Mönchengladbach",
+      "zeit": "29.01.2027, 21 Uhr–05.02.2027, 21 Uhr",
+      "info": "Einschränkungen bei RE4, RE8 und RB33; Details und Ersatzverkehr in den geprüften Übersichten offen. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE4",
+        "RE8",
+        "RB33"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2027-01-29T21:00",
+          "2027-02-05T21:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE44 anderer Fahrzeugeinsatz",
+      "zeit": "04.01.2027, 03 Uhr–05.02.2027, 23:59 Uhr",
+      "info": "Anderer Fahrzeugeinsatz; Details in der Quelle nicht vollständig lesbar. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE44"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2027-01-04T03:00",
+          "2027-02-05T23:59"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "Essen Hbf–Essen-Steele",
+      "zeit": "05.02.2027, 21 Uhr–27.02.2027, 21 Uhr",
+      "info": "Kabelarbeiten mit Umleitungen und Teilausfällen bei RE49, RB33, S1, S3 und S9; Bus-SEV angekündigt, Detailfahrpläne offen. [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "RE49",
+        "RB33",
+        "S1",
+        "S3",
+        "S9"
+      ],
+      "relevanz": "Hinweis",
       "zeiten": [
         [
           "2027-02-05T21:00",
+          "2027-02-27T21:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "Euskirchen–Bonn",
+      "zeit": "01.02.–01.03.2027, Uhrzeiten nicht genannt",
+      "info": "Einschränkungen bei RB23 und RE12 laut go.Rheinland-Stand 25.11.2026; genaue Uhrzeiten und Ersatzverkehr offen. [go.Rheinland](https://www.gorheinland.com/auskunft/baustellenuebersicht)",
+      "linien": [
+        "RB23",
+        "RE12"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2027-02-01T00:00",
+          "2027-03-01T23:59"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RB37 Neuss–Düsseldorf/Krefeld",
+      "zeit": "04.02.–14.05.2027, Beginn-Uhrzeit nicht genannt",
+      "info": "Einschränkungen im Gesamtprojekt Neuss–Düsseldorf/Krefeld; genaue Beginn-Uhrzeit und Ersatzverkehr offen. [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "RB37"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2027-02-04T00:00",
           "2027-05-14T21:00"
-        ]
-      ]
-    },
-    {
-      "status": "BESTAND",
-      "titel": "RE7 Neuss–Düsseldorf / Neuss–Krefeld",
-      "zeit": "05.02.2027, 21 Uhr–14.05.2027, 21 Uhr",
-      "info": "Umleitungen und Teilausfälle, Bus-SEV; konkrete RE7-Halte und Fahrpläne offen. [VRR Jahresausblick](https://www.vrr.de/aktuelles/meldungen/umfangreiche-bauarbeiten-im-schienennetz-das-erwartet-fahrgaeste-in-2027/) / [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
-      "linien": [
-        "RE7"
-      ],
-      "relevanz": "Direkt",
-      "zeiten": [
-        [
-          "2027-02-05T21:00",
-          "2027-05-14T21:00"
-        ]
-      ]
-    },
-    {
-      "status": "NEU",
-      "titel": "S28 Düsseldorf-Gerresheim–Mettmann Stadtwald",
-      "zeit": "bis 18.12., So–Do jeweils 20–04 Uhr",
-      "info": "Teilausfälle, Bus-SEV. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
-      "linien": [
-        "S28"
-      ],
-      "relevanz": "Umstieg",
-      "zeiten": [
-        [
-          "2026-12-14T20:00",
-          "2026-12-15T04:00"
-        ],
-        [
-          "2026-12-15T20:00",
-          "2026-12-16T04:00"
-        ],
-        [
-          "2026-12-16T20:00",
-          "2026-12-17T04:00"
-        ],
-        [
-          "2026-12-17T20:00",
-          "2026-12-18T04:00"
-        ]
-      ]
-    },
-    {
-      "status": "NEU",
-      "titel": "S28 Wuppertal-Vohwinkel–Wuppertal Hbf",
-      "zeit": "14.12., 00–20 Uhr (Prognose)",
-      "info": "Fahrzeugreparatur, Teilausfälle; S8/S9 oder RB48 als Alternativen. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
-      "linien": [
-        "S28"
-      ],
-      "relevanz": "Hinweis",
-      "zeiten": [
-        [
-          "2026-12-14T00:00",
-          "2026-12-14T20:00"
-        ]
-      ]
-    },
-    {
-      "status": "NEU",
-      "titel": "RE10 Düsseldorf–Krefeld",
-      "zeit": "14.12., 21:30–15.12., 05 Uhr",
-      "info": "Teilausfälle, Bus-SEV. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
-      "linien": [
-        "RE10"
-      ],
-      "relevanz": "Hinweis",
-      "zeiten": [
-        [
-          "2026-12-14T21:30",
-          "2026-12-15T05:00"
-        ]
-      ]
-    },
-    {
-      "status": "NEU",
-      "titel": "S7 Solingen Mitte–Solingen Hbf",
-      "zeit": "17.12., 22 Uhr–18.12., 00:51",
-      "info": "Teilausfälle, Bus-SEV. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
-      "linien": [
-        "S7"
-      ],
-      "relevanz": "Umstieg",
-      "zeiten": [
-        [
-          "2026-12-17T22:00",
-          "2026-12-18T00:51"
-        ]
-      ]
-    },
-    {
-      "status": "NEU",
-      "titel": "RE3 Düsseldorf–Herne-Wanne-Eickel",
-      "zeit": "25.12.2026–22.01.2027",
-      "info": "Teilausfälle; Schnellbus Oberhausen–Gelsenkirchen–Wanne-Eickel; RE5/RE19 als Alternative Düsseldorf–Oberhausen. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
-      "linien": [
-        "RE3"
-      ],
-      "relevanz": "Hinweis",
-      "zeiten": [
-        [
-          "2026-12-25T00:00",
-          "2027-01-22T23:59"
         ]
       ]
     },
@@ -383,17 +702,520 @@
     },
     {
       "status": "NEU",
-      "titel": "S1 Essen Hbf–Essen-Steele",
-      "zeit": "05.02.2027, 21 Uhr–27.02.2027, 21 Uhr",
-      "info": "Kabelarbeiten, Umleitungen und Teilausfälle, Bus-SEV; Detailfahrpläne folgen. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "titel": "S12 Siegstrecke",
+      "zeit": "13.12.2026–09.07.2027; Phase 18.12., 22 Uhr–21.12., 04 Uhr",
+      "info": "Großmaßnahme; in der genannten Phase Sperrerweiterung mit SEV. Weitere Phasen und konkrete Fahrten in den geprüften Übersichten offen. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "S12"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-13T00:00",
+          "2027-07-09T23:59"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RB35 Duisburg-Hochfeld Süd–Oberhausen",
+      "zeit": "14.12.2026–09.07.2027, 23:59 Uhr",
+      "info": "Langfristige Einschränkung; konkrete Fahrten und Ersatzverkehr in den geprüften Übersichten offen. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RB35"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-14T00:00",
+          "2027-07-09T23:59"
+        ]
+      ]
+    },
+    {
+      "status": "BESTAND",
+      "titel": "S1 Regelfahrplan",
+      "zeit": "ab 13.12.2026",
+      "info": "Zwei zusätzliche Nachtfahrten Dortmund–Solingen für Stundentakt; Essen–Dortmund werktags und samstags bis ca. 20 Uhr Viertelstundentakt. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
       "linien": [
         "S1"
       ],
       "relevanz": "Hinweis",
       "zeiten": [
         [
-          "2027-02-05T21:00",
-          "2027-02-27T21:00"
+          "2026-12-13T00:00",
+          null
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE2 / RE41 Münster–Herne/Essen",
+      "zeit": "18.12., 21 Uhr–25.12., 21 Uhr",
+      "info": "Einschränkungen mit Ersatz durch RE42 beziehungsweise SEV laut Übersicht; konkrete Fahrten offen. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE2",
+        "RE41"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-18T21:00",
+          "2026-12-25T21:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RB27 Grevenbroich–Rheydt-Odenkirchen",
+      "zeit": "25.12., 00:59–07 Uhr",
+      "info": "Defektes Stellwerk; Verspätungen und Teilausfälle möglich, kein SEV genannt. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RB27"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-25T00:59",
+          "2026-12-25T07:00"
+        ]
+      ]
+    },
+    {
+      "status": "AUFGEHOBEN",
+      "titel": "RB27 Bonn-Oberkassel–Bonn-Beuel",
+      "zeit": "25.12., 02–07 Uhr",
+      "info": "Weichenreparatur beendet; Restverspätungen waren noch möglich. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RB27"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-25T02:00",
+          "2026-12-25T07:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE44 Personalausfall Bottrop–Moers",
+      "zeit": "23.12., 05–22 Uhr; Text bis 21:30 Uhr",
+      "info": "Mehrere Ausfälle Bottrop–Moers; kein SEV genannt. Kopf- und Textende weichen ab. [Zuginfo NRW](https://www.zuginfo.nrw/meldung/143057)",
+      "linien": [
+        "RE44"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-23T05:00",
+          "2026-12-23T22:00"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "S28 Reparatur Wuppertal Hbf–Wuppertal-Vohwinkel",
+      "zeit": "21.12., 03 Uhr–23.12., 20 Uhr",
+      "info": "Teilausfälle durch Reparatur an mehreren Zügen. Spätere Quelle nennt Beginn 21.12., 16:35 Uhr; SEV-Abschnitt und Zeiten nicht verifiziert. [Zuginfo NRW](https://www.zuginfo.nrw/meldung/142753)",
+      "linien": [
+        "S28"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-21T03:00",
+          "2026-12-23T20:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE4 Personalausfall",
+      "zeit": "23.12., 06:15–18:15 Uhr; Text bis 18:10 Uhr",
+      "info": "Ausfälle Hagen 06:15–Aachen 08:50 und Aachen 15:18–Hagen 18:11; kein SEV genannt. [Zuginfo NRW](https://www.zuginfo.nrw/meldung/143103)",
+      "linien": [
+        "RE4"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-23T06:15",
+          "2026-12-23T18:15"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE19 Personalausfall",
+      "zeit": "23.12., 05:30–13:35 Uhr; Text bis 08:15 Uhr",
+      "info": "Ausfälle Düsseldorf 05:30–Bocholt 07:12 und Bocholt 06:45–Düsseldorf 08:35; kein SEV genannt. Kopf- und Textende weichen ab. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE19"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-23T05:30",
+          "2026-12-23T13:35"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE5 Personalausfall",
+      "zeit": "23.12., 05:30–11:30 Uhr; Text bis 11:20 Uhr",
+      "info": "Ausfälle Wesel 09:14–Koblenz 11:37 und Koblenz 08:19–Wesel 10:47; kein SEV genannt. Kopf- und Textende weichen ab. [Zuginfo NRW](https://www.zuginfo.nrw/meldung/143102)",
+      "linien": [
+        "RE5"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2026-12-23T05:30",
+          "2026-12-23T11:30"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RB50 / RB51 Dortmund Hbf–Derne",
+      "zeit": "23.12., 05:30–07:49 Uhr",
+      "info": "Signalreparatur; Folgen möglich. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RB50",
+        "RB51"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-23T05:30",
+          "2026-12-23T07:49"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE44 SEV",
+      "zeit": "22.12., 01:18–22 Uhr",
+      "info": "Ersatzverkehr; Abschnitt und SEV-Zeiten in der Übersicht offen. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE44"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-22T01:18",
+          "2026-12-22T22:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S7 Reparatur Solingen–Wuppertal/Remscheid",
+      "zeit": "22.12., 05:30–18:15 Uhr",
+      "info": "Teilausfälle durch Reparatur; kein SEV in der Übersicht genannt. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "S7"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-22T05:30",
+          "2026-12-22T18:15"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE1 Reparatur Aachen–Köln",
+      "zeit": "22.12., 06–18 Uhr",
+      "info": "Reparatur an mehreren Zügen; nur Westabschnitt Aachen–Köln genannt, kein Abschnitt Düsseldorf–Opladen. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE1"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-22T06:00",
+          "2026-12-22T18:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RB31 Einschränkung",
+      "zeit": "22.12., 10:30–17 Uhr",
+      "info": "Einschränkungen; Abschnitt und Ersatzverkehr in der Übersicht offen. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RB31"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-22T10:30",
+          "2026-12-22T17:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE19 Personalausfall Düsseldorf–Arnhem/Emmerich",
+      "zeit": "22.12., 05:30–14:15 Uhr",
+      "info": "Einzelne Ausfälle; SEV genannt, aber keine SEV-Zeiten in der Übersicht. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE19"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-22T05:30",
+          "2026-12-22T14:15"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE7 Personalausfall",
+      "zeit": "22.12., 05:30–12:30 Uhr",
+      "info": "Ausfälle auf dem gesamten Laufweg, unter anderem Krefeld 05:35–Rheine 08:51 und Rheine 09:08–Krefeld 12:24; kein SEV genannt. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE7"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2026-12-22T05:30",
+          "2026-12-22T12:30"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE4 Fahrzeugtausch Aachen–Düsseldorf",
+      "zeit": "22.12., 05:45–08:30 Uhr",
+      "info": "Drei Fahrten Aachen–Düsseldorf ausfallend; kein SEV in der Übersicht genannt. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE4"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-22T05:45",
+          "2026-12-22T08:30"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE10 Reparatur",
+      "zeit": "22.12., 06–08:15 Uhr",
+      "info": "Einschränkungen durch Reparatur; Abschnitt und Ersatzverkehr in der Übersicht offen. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE10"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-22T06:00",
+          "2026-12-22T08:15"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE3 / RB32 / RB35 Essen-Altenessen–Gelsenkirchen",
+      "zeit": "22.12., 04:47–06:47 Uhr",
+      "info": "Weichenreparatur mit möglichen Verspätungen und Teilausfällen. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE3",
+        "RB32",
+        "RB35"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-22T04:47",
+          "2026-12-22T06:47"
+        ]
+      ]
+    },
+    {
+      "status": "AUFGEHOBEN",
+      "titel": "RE6 / RE7 / S11 Dormagen",
+      "zeit": "22.12., 05:36–06:30 Uhr",
+      "info": "Unbefugte Personen aufgegriffen; Beeinträchtigung beendet, Folgeverspätungen und Teilausfälle waren danach noch möglich. [Zuginfo NRW](https://www.zuginfo.nrw/) · [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "linien": [
+        "RE6",
+        "RE7",
+        "S11"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2026-12-22T05:36",
+          "2026-12-22T06:30"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "Bochum–Dortmund",
+      "zeit": "16.12., 11:21 Uhr–22.12., 06:30 Uhr",
+      "info": "Verspätungen und Umleitung über Gelsenkirchen. Zunächst RE1/RE6/RE11 genannt, zuletzt RE1/RE11 ohne RE6; zwischenzeitlich in einer Liste nicht auffindbar, keine bestätigte Aufhebung. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE1",
+        "RE11"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-16T11:21",
+          "2026-12-22T06:30"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S7 Erkrankung / Weichenstörung Wuppertal",
+      "zeit": "21.12., 04–21:17 Uhr",
+      "info": "Teilausfälle Solingen–Wuppertal durch Erkrankung; zusätzlich Weichenstörung Wuppertal Hbf 04–08 Uhr. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "S7"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-21T04:00",
+          "2026-12-21T21:17"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE10 Personalmangel Kleve–Krefeld",
+      "zeit": "21.12., 05–07:45 Uhr",
+      "info": "Teilausfälle Kleve–Krefeld; kein SEV in der Übersicht genannt. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE10"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-21T05:00",
+          "2026-12-21T07:45"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S9 Hagen–Wuppertal-Oberbarmen Richtung Haltern",
+      "zeit": "21.12.2026, 04:45–05:00",
+      "info": "Haltausfälle, Bus-SEV. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "S9"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-21T04:45",
+          "2026-12-21T05:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S9 Essen Hbf–Wuppertal Hbf",
+      "zeit": "19.12., 04:45 Uhr–21.12., 05 Uhr",
+      "info": "Teilausfälle mit SEV; Ausweichroute über Wuppertal eingeschränkt. [Zuginfo NRW](https://www.zuginfo.nrw/) · [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "S9"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-19T04:45",
+          "2026-12-21T05:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S8 Auskunftssystem",
+      "zeit": "19.12., 20:24 Uhr–21.12., 03 Uhr",
+      "info": "Störung des Auskunftssystems; betriebliche Folgen in der Übersicht nicht konkretisiert. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "S8"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-19T20:24",
+          "2026-12-21T03:00"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "S28 Düsseldorf–Wuppertal",
+      "zeit": "19.12., 03 Uhr–21.12., 03 Uhr",
+      "info": "Teilausfälle Düsseldorf Hbf–Wuppertal Hbf, Bus-SEV Gerresheim–Wuppertal Hbf; S8/S9 als Alternativen. [Zuginfo NRW](https://www.zuginfo.nrw/?msg=141333)",
+      "linien": [
+        "S28"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-19T03:00",
+          "2026-12-21T03:00"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "RB31 Duisburg–Moers",
+      "zeit": "20.12., 21:26 Uhr–21.12., 02:06 Uhr",
+      "info": "Nachteinschränkung Duisburg–Moers; eine frühere, breitere Zeitraumangabe wurde durch dieses Fenster ersetzt. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RB31"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-20T21:26",
+          "2026-12-21T02:06"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE19 Emmerich–Wesel",
+      "zeit": "19.12., 00 Uhr–20.12., 23:59 Uhr",
+      "info": "Teilausfälle Emmerich–Wesel mit SEV; SEV-Zeiten hier nicht übernommen. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE19"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-19T00:00",
+          "2026-12-20T23:59"
+        ]
+      ]
+    },
+    {
+      "status": "GEÄNDERT",
+      "titel": "S8 Wuppertal-Vohwinkel–Neuss",
+      "zeit": "18.12., 20:40–20.12., 23:50",
+      "info": "Umleitung mit Haltausfällen, Zusatzhalt Düsseldorf-Bilk und Ersatzbussen; verlegte Haltestelle Wuppertal Berliner Straße. Quellenkopf 18.12., 20:30 Uhr, Text 20:40 Uhr. Anschluss Gruiten separat prüfen. [VRR Baustellen](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "S8"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-18T20:40",
+          "2026-12-20T23:50"
         ]
       ]
     },
@@ -431,33 +1253,529 @@
     },
     {
       "status": "NEU",
-      "titel": "S9 Hagen–Wuppertal-Oberbarmen Richtung Haltern",
-      "zeit": "21.12.2026, 04:45–05:00",
-      "info": "Haltausfälle, Bus-SEV. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "titel": "S8 Erkrankung",
+      "zeit": "20.12., 07:18–14:41 Uhr",
+      "info": "Einschränkungen durch Erkrankung; nur in Zuginfo gefunden, nicht in mobil.nrw. [Zuginfo NRW](https://www.zuginfo.nrw/)",
       "linien": [
-        "S9"
+        "S8"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-20T07:18",
+          "2026-12-20T14:41"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RB48 Personalausfall",
+      "zeit": "20.12., 05–11:50 Uhr",
+      "info": "Einzelne Ausfälle Bonn-Mehlem–Wuppertal, genannt unter anderem Fahrten 06:12 und 09:12 Uhr; kein Ersatz genannt. [Zuginfo NRW](https://www.zuginfo.nrw/) · [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "linien": [
+        "RB48"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2026-12-20T05:00",
+          "2026-12-20T11:50"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE6 Personalausfall",
+      "zeit": "20.12., 05–09 Uhr",
+      "info": "Einzelne Ausfälle Minden–Köln/Bonn Flughafen, unter anderem 06:12 Uhr Düsseldorf–Köln/Bonn Flughafen; eine Fahrt beginnt 07:48 Uhr in Düsseldorf. Kein Ersatz genannt. [Zuginfo NRW](https://www.zuginfo.nrw/) · [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "linien": [
+        "RE6"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2026-12-20T05:00",
+          "2026-12-20T09:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RB39 Düsseldorf–Duisburg",
+      "zeit": "19.12., 23 Uhr–20.12., 07 Uhr",
+      "info": "Nachteinschränkung Düsseldorf–Duisburg; Ersatzverkehr in der Übersicht nicht ausgelesen. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) · [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RB39"
       ],
       "relevanz": "Hinweis",
       "zeiten": [
         [
-          "2026-12-21T04:45",
-          "2026-12-21T05:00"
+          "2026-12-19T23:00",
+          "2026-12-20T07:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE6 Personalausfall",
+      "zeit": "19.12., 04:45 Uhr–20.12., 02 Uhr",
+      "info": "Einzelne Ausfälle Minden–Köln/Bonn Flughafen, auch nach 23 Uhr; kein SEV genannt. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) · [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE6"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2026-12-19T04:45",
+          "2026-12-20T02:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RB48 Personalausfall",
+      "zeit": "19.12., 05:12 Uhr–20.12., 01 Uhr",
+      "info": "Einzelne Ausfälle Bonn-Mehlem–Wuppertal Hbf, auch nach 23 Uhr; kein SEV genannt. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) · [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RB48"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2026-12-19T05:12",
+          "2026-12-20T01:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE7 Personalausfall",
+      "zeit": "19.12., 04:56 Uhr–20.12., 00 Uhr",
+      "info": "Einzelne Ausfälle Rheine–Krefeld Hbf; kein SEV genannt. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) · [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE7"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2026-12-19T04:56",
+          "2026-12-20T00:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE11 Personalausfall",
+      "zeit": "19.12., 04:36–23:59 Uhr",
+      "info": "Einzelne Ausfälle Kassel-Wilhelmshöhe–Düsseldorf; kein SEV in der Übersicht genannt. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) · [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE11"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-19T04:36",
+          "2026-12-19T23:59"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE19 Emmerich Umstieg",
+      "zeit": "19.12., 05:05–15 Uhr",
+      "info": "Beeinträchtigter Umstieg in Emmerich; Details offen. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) · [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE19"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-19T05:05",
+          "2026-12-19T15:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE42 / RB33 Viersen–Krefeld",
+      "zeit": "19.12., 05:42–12 Uhr",
+      "info": "Einschränkungen Viersen–Krefeld; Details und Ersatzverkehr offen. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) · [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE42",
+        "RB33"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-19T05:42",
+          "2026-12-19T12:00"
         ]
       ]
     },
     {
       "status": "GEÄNDERT",
-      "titel": "S6 Köln-Mülheim–Köln-Worringen",
-      "zeit": "15.01.2027, 22 Uhr–16.01., 05 Uhr",
-      "info": "Zugausfall, Bus-SEV. [DB InfraGO, 21.12.](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Baustart-im-Koelner-Bahnknoten-DB-nimmt-neues-Stellwerk-in-Betrieb--14120080)",
+      "titel": "Raum Wuppertal Hbf",
+      "zeit": "17.12., 22 Uhr–19.12., 07 Uhr",
+      "info": "Verspätungen und Teilausfälle bei RE4, RE7, RE13, RE49, RB48, S7, S8, S9 und S28; Ende gegenüber der ersten Meldung auf 19.12., 07 Uhr verlängert. [Zuginfo NRW](https://www.zuginfo.nrw/)",
       "linien": [
-        "S6"
+        "RE4",
+        "RE7",
+        "RE13",
+        "RE49",
+        "RB48",
+        "S7",
+        "S8",
+        "S9",
+        "S28"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-17T22:00",
+          "2026-12-19T07:00"
+        ]
+      ]
+    },
+    {
+      "status": "AUFGEHOBEN",
+      "titel": "RE1 / RE9 Eschweiler Hbf",
+      "zeit": "beendet 19.12., 03:37 Uhr",
+      "info": "Beeinträchtigung beendet, Verkehr wieder planmäßig. [Zuginfo NRW](https://www.zuginfo.nrw/) · [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "linien": [
+        "RE1",
+        "RE9"
       ],
       "relevanz": "Hinweis",
       "zeiten": [
         [
-          "2027-01-15T22:00",
-          "2027-01-16T05:00"
+          "2026-12-19T03:37",
+          "2026-12-19T03:37"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S28 Wuppertal Hbf–Wuppertal-Vohwinkel",
+      "zeit": "16.12., 09:30 Uhr–18.12., 20 Uhr",
+      "info": "Teilausfälle; kein SEV in der Übersicht genannt. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "S28"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-16T09:30",
+          "2026-12-18T20:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE5 Personalausfall",
+      "zeit": "18.12., 06–13 Uhr",
+      "info": "Einzelne Ausfälle, unter anderem Wesel 07:07–Koblenz 09:42 und Koblenz 10:16–Wesel 12:53; Folgetakt prüfen, kein SEV genannt. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) · [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE5"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2026-12-18T06:00",
+          "2026-12-18T13:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE7 Personalausfall",
+      "zeit": "18.12., 04:30–11 Uhr",
+      "info": "Einzelne Ausfälle, unter anderem Hamm 05:00–Krefeld 07:24 und Krefeld 07:35–Rheine 10:51; Folgetakt prüfen, kein SEV genannt. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) · [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE7"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-18T04:30",
+          "2026-12-18T11:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "Köln Süd Bahnsteigbeleuchtung",
+      "zeit": "17.12., 17:58 Uhr–18.12., 08 Uhr",
+      "info": "Beeinträchtigung der Bahnsteigbeleuchtung bei RE5, RB24, RE22, RB26 und RB48. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE5",
+        "RB24",
+        "RE22",
+        "RB26",
+        "RB48"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-17T17:58",
+          "2026-12-18T08:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE6 / RE7 / S11 Köln Hbf–Neuss Hbf",
+      "zeit": "18.12., 04:30–07:32 Uhr",
+      "info": "Verspätungen; Folgeauswirkungen auf Anschlüsse möglich. [Zuginfo NRW](https://www.zuginfo.nrw/) · [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "linien": [
+        "RE6",
+        "RE7",
+        "S11"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2026-12-18T04:30",
+          "2026-12-18T07:32"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S28 Kaarst IKEA–Kaarster See",
+      "zeit": "18.12., 05:30–07:30 Uhr",
+      "info": "Teilausfälle; SEV-Taxis ohne veröffentlichte Zeiten in der Übersicht. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "linien": [
+        "S28"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-18T05:30",
+          "2026-12-18T07:30"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE13 Ausfälle",
+      "zeit": "18.12., 04:39–07:11 Uhr",
+      "info": "Einzelne Ausfälle; kein SEV in der Übersicht genannt. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "RE13"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-18T04:39",
+          "2026-12-18T07:11"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S1 / RE47 Solingen Hbf–Hilden",
+      "zeit": "18.12., 04:55–06:55 Uhr",
+      "info": "Verspätungen. Linienangabe widersprüchlich: mobil.nrw nennt S1, Zuginfo zusätzlich RE47. [Zuginfo NRW](https://www.zuginfo.nrw/) · [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "linien": [
+        "S1",
+        "RE47"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-18T04:55",
+          "2026-12-18T06:55"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S1 / S6 Düsseldorf-Eller Süd–Düsseldorf-Oberbilk",
+      "zeit": "17.12., 16:03 Uhr–18.12., 06:30 Uhr",
+      "info": "Verspätungen im Düsseldorfer Stadtgebiet. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html) · [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "S1",
+        "S6"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2026-12-17T16:03",
+          "2026-12-18T06:30"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S28 Düsseldorf-Gerresheim–Mettmann Stadtwald",
+      "zeit": "bis 18.12., So–Do jeweils 20–04 Uhr",
+      "info": "Teilausfälle, Bus-SEV. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "S28"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-14T20:00",
+          "2026-12-15T04:00"
+        ],
+        [
+          "2026-12-15T20:00",
+          "2026-12-16T04:00"
+        ],
+        [
+          "2026-12-16T20:00",
+          "2026-12-17T04:00"
+        ],
+        [
+          "2026-12-17T20:00",
+          "2026-12-18T04:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S7 Solingen Mitte–Solingen Hbf",
+      "zeit": "17.12., 22 Uhr–18.12., 00:51",
+      "info": "Teilausfälle, Bus-SEV. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "S7"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-17T22:00",
+          "2026-12-18T00:51"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S7 / RE47 Solingen–Wuppertal",
+      "zeit": "17.12.2026, Uhrzeiten nicht genannt",
+      "info": "Ausfälle und langsamere Fahrt gemeldet; genaue Uhrzeiten und Abschnitt in der Übersicht nicht genannt. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "S7",
+        "RE47"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-17T00:00",
+          "2026-12-17T23:59"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S1 gesamter Laufweg",
+      "zeit": "17.12., 07–18 Uhr",
+      "info": "Ausfälle auf dem gesamten Laufweg; kein Ersatzverkehr in der Übersicht genannt. [Zuginfo NRW](https://www.zuginfo.nrw/)",
+      "linien": [
+        "S1"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-17T07:00",
+          "2026-12-17T18:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "RE10 Düsseldorf–Krefeld",
+      "zeit": "14.12., 21:30–15.12., 05 Uhr",
+      "info": "Teilausfälle, Bus-SEV. [VRR](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)",
+      "linien": [
+        "RE10"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-14T21:30",
+          "2026-12-15T05:00"
+        ]
+      ]
+    },
+    {
+      "status": "NEU",
+      "titel": "S28 Wuppertal-Vohwinkel–Wuppertal Hbf",
+      "zeit": "14.12., 00–20 Uhr (Prognose)",
+      "info": "Fahrzeugreparatur, Teilausfälle; S8/S9 oder RB48 als Alternativen. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "linien": [
+        "S28"
+      ],
+      "relevanz": "Hinweis",
+      "zeiten": [
+        [
+          "2026-12-14T00:00",
+          "2026-12-14T20:00"
+        ]
+      ]
+    },
+    {
+      "status": "BESTAND",
+      "titel": "RE1 / RE7",
+      "zeit": "13.12., 04:49–14:51 (Text 11:24)",
+      "info": "Personalausfall: RE1 Köln 04:49 Richtung Hamm; RE7 Rheine 07:08 und Münster 08:35 Richtung Krefeld sowie Krefeld 11:35 Richtung Rheine entfallen; Folgetakte prüfen. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "linien": [
+        "RE1",
+        "RE7"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2026-12-13T04:49",
+          "2026-12-13T14:51"
+        ]
+      ]
+    },
+    {
+      "status": "BESTAND",
+      "titel": "S1 Duisburg-Rahm–Düsseldorf Flughafen",
+      "zeit": "07.12., 12:04–13.12., 10 Uhr (Prognose)",
+      "info": "Brückenschaden, Langsamfahrt, mögliche Teilausfälle; Dauer unklar. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "linien": [
+        "S1"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-07T12:04",
+          "2026-12-13T10:00"
+        ]
+      ]
+    },
+    {
+      "status": "BESTAND",
+      "titel": "RE5 Oberhausen–Sterkrade",
+      "zeit": "13.12., 04:08–07 Uhr",
+      "info": "Streckenreparatur beendet, Restverspätungen möglich. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "linien": [
+        "RE5"
+      ],
+      "relevanz": "Umstieg",
+      "zeiten": [
+        [
+          "2026-12-13T04:08",
+          "2026-12-13T07:00"
+        ]
+      ]
+    },
+    {
+      "status": "BESTAND",
+      "titel": "S6 Langenfeld-Berghausen–Leverkusen-Rheindorf",
+      "zeit": "13.12., 04:17–06:17",
+      "info": "Zugreparatur beendet, Restverspätungen und mögliche Teilausfälle. [mobil.nrw](https://www.mobil.nrw/spnv-meldungen.html)",
+      "linien": [
+        "S6"
+      ],
+      "relevanz": "Direkt",
+      "zeiten": [
+        [
+          "2026-12-13T04:17",
+          "2026-12-13T06:17"
         ]
       ]
     }
